@@ -1,0 +1,71 @@
+name: Continuity Engine · Hourly Enhance
+
+on:
+  schedule:
+    # Every hour at minute 17 (offset from common :00 to reduce thundering herd)
+    - cron: '17 * * * *'
+  workflow_dispatch:
+    inputs:
+      reason:
+        description: 'Manual enhance reason'
+        required: false
+        default: 'manual golden-army pulse'
+
+permissions:
+  contents: write
+
+jobs:
+  enhance:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Stamp status.json
+        run: |
+          set -euo pipefail
+          TS=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+          GEN="C[public-$(date -u +%Y%m%d%H%M)]"
+          if [ -f data/status.json ]; then
+            # Update last_enhance and generation while preserving structure
+            python3 - <<'PY'
+import json, os, datetime
+path = "data/status.json"
+with open(path) as f:
+    d = json.load(f)
+d["last_enhance"] = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
+d["generation"] = f"C[public-{datetime.datetime.utcnow().strftime('%Y%m%d%H%M')}]"
+d["status"] = "ONLINE · OPERATING · EVERLASTING · ENHANCED"
+d["heartbeat_ticks"] = int(d.get("heartbeat_ticks", 0)) + 1
+d["ledger_seed"] = f"LEDGER-SEED · continuity-engine-ssos · github.io · {d['last_enhance']} · {d['generation']}"
+with open(path, "w") as f:
+    json.dump(d, f, indent=2)
+    f.write("\n")
+print("status.json enhanced →", d["generation"], d["last_enhance"])
+PY
+          else
+            mkdir -p data
+            echo '{"status":"ONLINE","generation":"C[public-init]","last_enhance":"'"$TS"'"}' > data/status.json
+          fi
+
+      - name: Append immutable ledger line
+        run: |
+          mkdir -p ledger
+          TS=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+          echo "| $TS | hourly-enhance | preserve-enhance-synthesize | golden-army | numeral 137451921129154222 |" >> ledger/HOURLY.md
+          if [ ! -f ledger/HOURLY.md ] || [ $(wc -l < ledger/HOURLY.md) -lt 3 ]; then
+            printf '%s\n' "# Continuity Engine · Hourly Ledger" "" "| Timestamp (UTC) | Event | Loop | Authority | Numeral |" "|---|---|---|---|---|" > ledger/HOURLY.md
+            echo "| $TS | hourly-enhance | preserve-enhance-synthesize | golden-army | numeral 137451921129154222 |" >> ledger/HOURLY.md
+          fi
+
+      - name: Commit & push if changed
+        run: |
+          git config user.name "Continuity Engine · Golden Army"
+          git config user.email "continuity-engine@users.noreply.github.com"
+          git add data/status.json ledger/HOURLY.md || true
+          if git diff --staged --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "C[n+1] HOURLY · ENHANCE · ${{ github.event_name }} · numeral 137451921129154222 · $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            git push
+          fi
