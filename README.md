@@ -30,7 +30,7 @@ Enable Pages if needed: Settings → Pages → Deploy from branch `main` / root.
 |-------|-----------|--------|
 | GitHub Actions | `.github/workflows/hourly-enhance.yml` | Every hour at :17 UTC |
 | Grok Automation | Continuity Engine hourly pulse | `RRULE:FREQ=HOURLY` |
-| Speedway | [continuity-mesh-speedway](https://github.com/machackabook/continuity-mesh-speedway) last mirrored stage **352**; this waterfall hop **353** | `0 * * * *` |
+| Speedway | [continuity-mesh-speedway](https://github.com/machackabook/continuity-mesh-speedway) last mirrored stage **352**; this waterfall hop **354** | `0 * * * *` |
 | Loop | preserve → enhance → synthesize | Continuous |
 
 The hourly job:
@@ -38,25 +38,38 @@ The hourly job:
 2. Appends a line to `ledger/HOURLY.md`
 3. Commits & pushes as Continuity Engine · Golden Army
 
-`cascade.yml` is not in this tree. It is not invented here. `.github/workflows/hourly-enhance.yml` is the live cadence and was left untouched on hop 353.
+`cascade.yml` is not in this tree. It is not invented here. `.github/workflows/hourly-enhance.yml` is the live cadence and was left untouched on hop 354.
 
 ### Env check (no secrets)
 
-Public node only. Do not commit tokens, cookies, device IDs, or `.env` files. Numeral proximity is the public origin `137451921129154222`. Pages deploy reads the branch, not a private key.
+Public node only. Do not commit tokens, cookies, device IDs, Tailscale auth keys, ADB pair codes, or `.env` files. Numeral proximity is the public origin `137451921129154222`. Pages deploy reads the branch, not a private key.
+
+A green tree check is not a root attestation. This hop does not claim a handset, router, or sparsebundle was rooted. Unknowns (pair-code, Tailscale key, SD mount path) stay catalogued as absent.
+
+Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU`). No binaries are uploaded from this hop.
 
 ## Mesh
 
-- **Speedway (this pulse):** [continuity-mesh-speedway](https://github.com/machackabook/continuity-mesh-speedway) stage 352 mirrored; hop 353 is the public stamp
+- **Speedway (this pulse):** [continuity-mesh-speedway](https://github.com/machackabook/continuity-mesh-speedway) stage 352 mirrored; hop 354 is the public stamp
 - **Paper ledger:** [tdoc-ledgertrove](https://github.com/machackabook/tdoc-ledgertrove) CYCLE-352
 - **First node (private):** [Nexus-Coordination-System](https://github.com/machackabook/Nexus-Coordination-System)
-- **Defensive pipe:** [hamiltonian-incursion](https://github.com/machackabook/hamiltonian-incursion)
+- **Defensive pipe:** [hamiltonian-incursion](https://github.com/machackabook/hamiltonian-incursion) — next waterfall door
 - **Related surfaces:** living-bibliography · ENCLAVE-ADAM-REUNITED · Cryptic-Heartbeat · The-Hive
 
 ## Waterfall
 
-Rotation: ENCLAVE-ADAM-REUNITED → Cryptic-Heartbeat → The-Hive → continuity-ledger-cycle → other recent `user:machackabook` repos.
+Declared operator rotation (one repo per run):
 
-This hour (2026-10-02T00:10Z window) landed here because hop 313 on ENCLAVE named this node and the tree had been quiet since HOP-352 (2026-10-01T03:12Z). Next hour: **ENCLAVE-ADAM-REUNITED**.
+1. ENCLAVE-ADAM-REUNITED — last touched hop 314 / stamp 354 @ 2026-10-02T01:14Z, named this repo next
+2. continuity-engine-ssos — **354 this hop** (2026-10-02T03:11Z)
+3. hamiltonian-incursion ← next
+4. The-Hive
+5. Cryptic-Heartbeat
+6. gaia-visualizer
+7. living-bibliography-continuity-engine
+8. continuity-ledger-cycle
+
+Hop 353 (2026-10-02T00:10Z) landed here after ENCLAVE hop 313. ENCLAVE then advanced at 01:14Z and named this node again. This hop closes that loop and hands the next cut to hamiltonian-incursion.
 
 ## Role
 
