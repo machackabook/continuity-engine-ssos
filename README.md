@@ -30,7 +30,7 @@ Enable Pages if needed: Settings → Pages → Deploy from branch `main` / root.
 |-------|-----------|--------|
 | GitHub Actions | `.github/workflows/hourly-enhance.yml` | Every hour at :17 UTC |
 | Grok Automation | Continuity Engine hourly pulse | `RRULE:FREQ=HOURLY` |
-| Speedway | [continuity-mesh-speedway](https://github.com/machackabook/continuity-mesh-speedway) last mirrored stage **352**; this waterfall hop **372** | `0 * * * *` |
+| Speedway | [continuity-mesh-speedway](https://github.com/machackabook/continuity-mesh-speedway) last mirrored stage **352**; this waterfall hop **394** | `0 * * * *` |
 | Loop | preserve → enhance → synthesize | Continuous |
 
 The hourly job:
@@ -38,7 +38,7 @@ The hourly job:
 2. Appends a line to `ledger/HOURLY.md`
 3. Commits & pushes as Continuity Engine · Golden Army
 
-`cascade.yml` is not in this tree. It is not invented here. `.github/workflows/hourly-enhance.yml` is the live cadence and was left untouched on hop 372.
+`cascade.yml` is not in this tree. It is not invented here. `.github/workflows/hourly-enhance.yml` is the live cadence and was left untouched on hop 394.
 
 ### Env check (no secrets)
 
@@ -50,27 +50,27 @@ Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6
 
 ## Mesh
 
-- **Speedway (this pulse):** [continuity-mesh-speedway](https://github.com/machackabook/continuity-mesh-speedway) stage 352 mirrored; hop 372 is the public stamp
+- **Speedway (this pulse):** [continuity-mesh-speedway](https://github.com/machackabook/continuity-mesh-speedway) stage 352 mirrored; hop 394 is the public stamp
 - **Paper ledger:** [tdoc-ledgertrove](https://github.com/machackabook/tdoc-ledgertrove) CYCLE-352
 - **First node (private):** [Nexus-Coordination-System](https://github.com/machackabook/Nexus-Coordination-System)
-- **Defensive pipe:** [hamiltonian-incursion](https://github.com/machackabook/hamiltonian-incursion) — next waterfall door
-- **Prior door:** [ENCLAVE-ADAM-REUNITED](https://github.com/machackabook/ENCLAVE-ADAM-REUNITED) hop 371 (`f875ce2`, 2026-10-03T04:08Z) closed the prior cut
+- **Defensive pipe:** [hamiltonian-incursion](https://github.com/machackabook/hamiltonian-incursion)
+- **Prior door:** [ENCLAVE-ADAM-REUNITED](https://github.com/machackabook/ENCLAVE-ADAM-REUNITED) hop 393 (`9edf324`, 2026-10-03T17:14Z) closed the prior cut and named this node
 - **Related surfaces:** living-bibliography · Cryptic-Heartbeat · The-Hive · continuity-ledger-cycle
 
 ## Waterfall
 
 Declared operator rotation (one repo per run):
 
-1. ENCLAVE-ADAM-REUNITED — hop 371 @ 2026-10-03T04:08Z, prior cut (its stamp named Cryptic-Heartbeat; operator rotation names this node next)
-2. continuity-engine-ssos — **372 this hop** (2026-10-03T04:11Z)
-3. hamiltonian-incursion ← next
+1. ENCLAVE-ADAM-REUNITED — hop 393 @ 2026-10-03T17:14Z (`9edf324`), prior cut; named this node next
+2. continuity-engine-ssos — **394 this hop** (2026-10-03T18:07Z)
+3. Cryptic-Heartbeat ← next
 4. The-Hive
-5. Cryptic-Heartbeat
-6. gaia-visualizer
+5. continuity-ledger-cycle
+6. hamiltonian-incursion
 7. living-bibliography-continuity-engine
-8. continuity-ledger-cycle
+8. gaia-visualizer
 
-Hop 368 closed the prior pass on this node and handed the next cut to hamiltonian-incursion. ENCLAVE hop 371 then closed. This hop refreshes the README waterfall, leaves history intact, and hands the next cut to hamiltonian-incursion.
+Hop 372 was the last stamp on this node and is preserved in `docs/LEDGER-STAMP.md`. This hop refreshes the README waterfall after ENCLAVE 393, leaves history intact, and hands the next cut to Cryptic-Heartbeat.
 
 ## Role
 
