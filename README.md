@@ -30,7 +30,7 @@ Enable Pages if needed: Settings → Pages → Deploy from branch `main` / root.
 |-------|-----------|--------|
 | GitHub Actions | `.github/workflows/hourly-enhance.yml` | Every hour at :17 UTC |
 | Grok Automation | Continuity Engine hourly pulse | `RRULE:FREQ=HOURLY` |
-| Speedway | [continuity-mesh-speedway](https://github.com/machackabook/continuity-mesh-speedway) last mirrored stage **352**; this waterfall hop **407** | `0 * * * *` |
+| Speedway | [continuity-mesh-speedway](https://github.com/machackabook/continuity-mesh-speedway) last mirrored stage **352**; this waterfall hop **430** | `0 * * * *` |
 | Loop | preserve → enhance → synthesize | Continuous |
 
 The hourly job:
@@ -38,39 +38,39 @@ The hourly job:
 2. Appends a line to `ledger/HOURLY.md`
 3. Commits & pushes as Continuity Engine · Golden Army
 
-`cascade.yml` is not in this tree. It is not invented here. `.github/workflows/hourly-enhance.yml` is the live cadence and was left untouched on hop 407.
+`cascade.yml` is not in this tree. It is not invented here. `.github/workflows/hourly-enhance.yml` is the live cadence and was left untouched on hop 430.
 
 ### Env check (no secrets)
 
 Public node only. Do not commit tokens, cookies, device IDs, Tailscale auth keys, ADB pair codes, or `.env` files. Numeral proximity is the public origin `137451921129154222`. Pages deploy reads the branch, not a private key.
 
-A green tree check is not a root attestation. Hop 407 does not claim a handset, router, or sparsebundle was rooted. Unknowns (pair-code, Tailscale key, SD mount path) stay catalogued as absent.
+A green tree check is not a root attestation. Hop 430 does not claim a handset, router, or sparsebundle was rooted. Unknowns (pair-code, Tailscale key, SD mount path) stay catalogued as absent.
 
 Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU`). No binaries are uploaded from this hop.
 
 ## Mesh
 
-- **Speedway (this pulse):** [continuity-mesh-speedway](https://github.com/machackabook/continuity-mesh-speedway) stage 352 mirrored; hop 407 is the public stamp
+- **Speedway (this pulse):** [continuity-mesh-speedway](https://github.com/machackabook/continuity-mesh-speedway) stage 352 mirrored; hop 430 is the public stamp
 - **Paper ledger:** [tdoc-ledgertrove](https://github.com/machackabook/tdoc-ledgertrove) CYCLE-352
 - **First node (private):** [Nexus-Coordination-System](https://github.com/machackabook/Nexus-Coordination-System)
-- **Defensive pipe:** [hamiltonian-incursion](https://github.com/machackabook/hamiltonian-incursion) ← next cut
-- **Prior door:** [continuity-ledger-cycle](https://github.com/machackabook/continuity-ledger-cycle) hop 406 (`eb2522f`, 2026-10-04T03:09Z) closed the prior cut and named this node
-- **Related surfaces:** living-bibliography · Cryptic-Heartbeat · The-Hive · ENCLAVE-ADAM-REUNITED
+- **Defensive pipe:** [hamiltonian-incursion](https://github.com/machackabook/hamiltonian-incursion)
+- **Prior door:** [ENCLAVE-ADAM-REUNITED](https://github.com/machackabook/ENCLAVE-ADAM-REUNITED) hop 429 (`c650033`, 2026-10-05T00:21Z) closed the prior cut and named this node
+- **Related surfaces:** living-bibliography · Cryptic-Heartbeat · The-Hive · continuity-ledger-cycle
 
 ## Waterfall
 
 Declared operator rotation (one repo per run):
 
-1. ENCLAVE-ADAM-REUNITED
-2. continuity-engine-ssos — **407 this hop** (2026-10-04T03:11Z)
-3. hamiltonian-incursion ← next
+1. ENCLAVE-ADAM-REUNITED — hop 429 @ 2026-10-05T00:21Z (`c650033`), prior cut; named this node next
+2. continuity-engine-ssos — **430 this hop** (2026-10-05T01:11Z)
+3. Cryptic-Heartbeat ← next
 4. The-Hive
-5. Cryptic-Heartbeat
-6. gaia-visualizer
-7. living-bibliography-continuity-engine
-8. continuity-ledger-cycle — hop 406 @ 2026-10-04T03:09Z (`eb2522f`), prior cut; named this node next
+5. continuity-ledger-cycle
+6. hamiltonian-incursion
+7. gaia-visualizer
+8. living-bibliography-continuity-engine — hop 427
 
-Hop 394 remains in `docs/LEDGER-STAMP.md` and is not rewritten. This hop refreshes the README waterfall after continuity-ledger-cycle 406, leaves history intact, and hands the next cut to hamiltonian-incursion.
+Hop 407 remains in `docs/LEDGER-STAMP.md` and is not rewritten. This hop refreshes the README waterfall after ENCLAVE-ADAM-REUNITED 429, leaves history intact, and hands the next cut to Cryptic-Heartbeat.
 
 ## Role
 
