@@ -30,7 +30,7 @@ Enable Pages if needed: Settings → Pages → Deploy from branch `main` / root.
 |-------|-----------|--------|
 | GitHub Actions | `.github/workflows/hourly-enhance.yml` | Every hour at :17 UTC |
 | Grok Automation | Continuity Engine hourly pulse | `RRULE:FREQ=HOURLY` |
-| Speedway | [continuity-mesh-speedway](https://github.com/machackabook/continuity-mesh-speedway) last mirrored stage **352**; this waterfall hop **457** | `0 * * * *` |
+| Speedway | [continuity-mesh-speedway](https://github.com/machackabook/continuity-mesh-speedway) last mirrored stage **352**; this waterfall hop **463** | `0 * * * *` |
 | Loop | preserve → enhance → synthesize | Continuous |
 
 The hourly job:
@@ -38,7 +38,7 @@ The hourly job:
 2. Appends a line to `ledger/HOURLY.md`
 3. Commits & pushes as Continuity Engine · Golden Army
 
-`cascade.yml` is not in this tree. It is not invented here. `.github/workflows/hourly-enhance.yml` is the live cadence and was left untouched on hop 457.
+`cascade.yml` is not in this tree. It is not invented here. `.github/workflows/hourly-enhance.yml` is the live cadence and was left untouched on hop 463.
 
 ### Env check (no secrets)
 
@@ -52,30 +52,30 @@ command -v git && command -v bash
 test -f README.md && test -f docs/LEDGER-STAMP.md && echo stamp-ok
 ```
 
-Expected: git and bash present, stamp file readable, no secrets in the working tree. A green tree check is not a root attestation. Hop 457 does not claim a handset, router, or sparsebundle was rooted. Unknowns (pair-code, Tailscale key, SD mount path) stay catalogued as absent. A found key is a stop, not a stamp.
+Expected: git and bash present, stamp file readable, no secrets in the working tree. A green tree check is not a root attestation. Hop 463 does not claim a handset, router, or sparsebundle was rooted. Unknowns (pair-code, Tailscale key, SD mount path) stay catalogued as absent. A found key is a stop, not a stamp.
 
 Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU`). No binaries are uploaded from this hop.
 
 ## Mesh
 
-- **Speedway (this pulse):** [continuity-mesh-speedway](https://github.com/machackabook/continuity-mesh-speedway) stage 352 mirrored; hop 457 is the public stamp
+- **Speedway (this pulse):** [continuity-mesh-speedway](https://github.com/machackabook/continuity-mesh-speedway) stage 352 mirrored; hop 463 is the public stamp
 - **Paper ledger:** [tdoc-ledgertrove](https://github.com/machackabook/tdoc-ledgertrove) CYCLE-352
 - **First node (private):** [Nexus-Coordination-System](https://github.com/machackabook/Nexus-Coordination-System)
-- **Prior door:** [ENCLAVE-ADAM-REUNITED](https://github.com/machackabook/ENCLAVE-ADAM-REUNITED) hop 456 (`7b47d192`, 2026-10-06T01:13Z) named this node next
+- **Prior door:** [ENCLAVE-ADAM-REUNITED](https://github.com/machackabook/ENCLAVE-ADAM-REUNITED) hop 462 (`e8ab6280`, 2026-10-06T04:13Z) named this node next
 - **Related surfaces:** living-bibliography · Cryptic-Heartbeat · The-Hive · continuity-ledger-cycle · gaia-visualizer · hamiltonian-incursion
 
 ## Waterfall
 
 Declared operator rotation (one repo per run):
 
-1. ENCLAVE-ADAM-REUNITED — hop 456 closed 2026-10-06T01:13Z (`7b47d192`) and named this node
-2. Cryptic-Heartbeat — same-minute pulse observed 2026-10-06T02:07Z; verify stamp before re-touch
-3. The-Hive — same-minute pulse observed 2026-10-06T02:07Z; verify stamp before re-touch
-4. continuity-ledger-cycle — hop 455 closed 2026-10-06T01:08Z (`422f0e4b`)
-5. continuity-engine-ssos — **457 this hop** (2026-10-06T02:08Z)
-6. Cryptic-Heartbeat — next, only if its stamp is older than this hop
+1. ENCLAVE-ADAM-REUNITED — hop 462 closed 2026-10-06T04:13Z (`e8ab6280`) and named this node
+2. Cryptic-Heartbeat — hop 458 closed 2026-10-06T02:12Z (`e4050207`); next seat after this hop
+3. The-Hive — verify stamp before re-touch; not this hour
+4. continuity-ledger-cycle — hop 461 closed 2026-10-06T04:10Z (`47adf52c`)
+5. continuity-engine-ssos — **463 this hop** (2026-10-06T05:07Z)
+6. Cryptic-Heartbeat — next hour
 
-Hop 451 remains in `docs/LEDGER-STAMP.md` and is not rewritten. This hop refreshes the README waterfall after ENCLAVE-ADAM-REUNITED 456, leaves history intact, and hands the next cut to Cryptic-Heartbeat.
+Hop 457 remains in `docs/LEDGER-STAMP.md` and is not rewritten. This hop refreshes the README waterfall after ENCLAVE-ADAM-REUNITED 462, leaves history intact, and hands the next cut to Cryptic-Heartbeat.
 
 ## Role
 
