@@ -32,7 +32,7 @@ Enable Pages if needed: Settings → Pages → Deploy from branch `main` / root.
 |-------|-----------|--------|
 | GitHub Actions | `.github/workflows/hourly-enhance.yml` | Every hour at :17 UTC |
 | Grok Automation | Continuity Engine hourly pulse | `RRULE:FREQ=HOURLY` |
-| Speedway | [continuity-mesh-speedway](https://github.com/machackabook/continuity-mesh-speedway) last mirrored stage **352**; this waterfall hop **612** | `0 * * * *` |
+| Speedway | [continuity-mesh-speedway](https://github.com/machackabook/continuity-mesh-speedway) last mirrored stage **352**; this waterfall hop **614** | `0 * * * *` |
 | Loop | preserve → enhance → synthesize | Continuous |
 
 The hourly job:
@@ -40,7 +40,7 @@ The hourly job:
 2. Appends a line to `ledger/HOURLY.md`
 3. Commits & pushes as Continuity Engine · Golden Army
 
-`cascade.yml` is not in this tree. It is not invented here. `.github/workflows/hourly-enhance.yml` is the live cadence and was left untouched on hop 612.
+`cascade.yml` is not in this tree. It is not invented here. `.github/workflows/hourly-enhance.yml` is the live cadence and was left untouched on hop 614.
 
 ### Env check (no secrets)
 
@@ -54,24 +54,24 @@ command -v git && command -v bash
 test -f README.md && test -f docs/LEDGER-STAMP.md && echo stamp-ok
 ```
 
-Expected: git and bash present, stamp file readable, no secrets in the working tree. A green tree check is not a root attestation, not a Tailscale clearance, and not an ADB pair. Hop 612 does not claim a handset, router, or sparsebundle was rooted. Unknowns (pair-code, Tailscale key, SD mount path, device voiceprint) stay catalogued as absent. A found key is a stop, not a stamp. Missing keys are the correct state. This hop does not probe wireless debugging.
+Expected: git and bash present, stamp file readable, no secrets in the working tree. A green tree check is not a root attestation, not a Tailscale clearance, and not an ADB pair. Hop 614 does not claim a handset, router, or sparsebundle was rooted. Unknowns (pair-code, Tailscale key, SD mount path, device voiceprint) stay catalogued as absent. A found key is a stop, not a stamp. Missing keys are the correct state. This hop does not probe wireless debugging.
 
 Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU`). No binaries are uploaded from this hop.
 
 ## Mesh
 
-- **Speedway (this pulse):** [continuity-mesh-speedway](https://github.com/machackabook/continuity-mesh-speedway) stage 352 mirrored; hop 612 is the public stamp
+- **Speedway (this pulse):** [continuity-mesh-speedway](https://github.com/machackabook/continuity-mesh-speedway) stage 352 mirrored; hop 614 is the public stamp
 - **Paper ledger:** [tdoc-ledgertrove](https://github.com/machackabook/tdoc-ledgertrove) CYCLE-352
 - **First node (private):** [Nexus-Coordination-System](https://github.com/machackabook/Nexus-Coordination-System)
-- **Prior door:** [ENCLAVE-ADAM-REUNITED](https://github.com/machackabook/ENCLAVE-ADAM-REUNITED) hop 611 (2026-10-12T21:09Z) closed the hour. Operator ring seats this node next. Not re-touched.
+- **Prior door:** [ENCLAVE-ADAM-REUNITED](https://github.com/machackabook/ENCLAVE-ADAM-REUNITED) hop 613 (2026-10-12T23:11Z) closed the prior seat. Operator ring seats this node next. Not re-touched.
 - **Related surfaces:** living-bibliography · Cryptic-Heartbeat · The-Hive · ENCLAVE-ADAM-REUNITED · gaia-visualizer · hamiltonian-incursion
 
 ## Waterfall
 
 Declared operator rotation (one repo per run):
 
-1. ENCLAVE-ADAM-REUNITED — hop 611 closed @ 2026-10-12T21:09Z. Named the ring. Not re-touched.
-2. continuity-engine-ssos — **612 this hop** (2026-10-12T21:15Z / 2026-10-12 16:15 CDT).
+1. ENCLAVE-ADAM-REUNITED — hop 613 closed @ 2026-10-12T23:11Z. Named the ring. Not re-touched.
+2. continuity-engine-ssos — **614 this hop** (2026-10-12T23:17Z / 2026-10-12 18:17 CDT).
 3. hamiltonian-incursion — next.
 4. The-Hive — not this run
 5. Cryptic-Heartbeat — not this run
@@ -79,7 +79,17 @@ Declared operator rotation (one repo per run):
 7. living-bibliography-continuity-engine — not this run
 8. continuity-ledger-cycle — not this run
 
-Hop 611 remains in prior stamps and is not rewritten. This hop refreshes the README waterfall after ENCLAVE-ADAM-REUNITED 611, leaves history intact, and hands the next cut to hamiltonian-incursion.
+Hop 613 remains in prior stamps and is not rewritten. This hop refreshes the README waterfall after ENCLAVE-ADAM-REUNITED 613, leaves history intact, and hands the next cut to hamiltonian-incursion.
+
+## Waterfall receipt (hop 614)
+
+- utc: 2026-10-12T23:17Z
+- cdt: 2026-10-12 18:17 CDT
+- prior closed the hour: ENCLAVE-ADAM-REUNITED hop 613 @ 2026-10-12T23:11Z
+- local prior: hop 612 @ 2026-10-12T21:15Z preserved; not rewritten
+- cascade: `.github/workflows/cascade.yml` absent; not invented. `hourly-enhance.yml` left untouched
+- cloud index mention only: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU); no binaries uploaded
+- next: hamiltonian-incursion
 
 ## Waterfall receipt (hop 612)
 
@@ -87,16 +97,6 @@ Hop 611 remains in prior stamps and is not rewritten. This hop refreshes the REA
 - cdt: 2026-10-12 16:15 CDT
 - prior closed the hour: ENCLAVE-ADAM-REUNITED hop 611 @ 2026-10-12T21:09Z
 - local prior: hop 606 @ 2026-10-12T18:16Z preserved; not rewritten
-- cascade: `.github/workflows/cascade.yml` absent; not invented. `hourly-enhance.yml` left untouched
-- cloud index mention only: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU); no binaries uploaded
-- next: hamiltonian-incursion
-
-## Waterfall receipt (hop 606)
-
-- utc: 2026-10-12T18:16Z
-- cdt: 2026-10-12 13:16 CDT
-- prior closed the hour: ENCLAVE-ADAM-REUNITED hop 605 @ 2026-10-12T17:09Z
-- local prior: hop 604 @ 2026-10-12T15:20Z preserved; not rewritten
 - cascade: `.github/workflows/cascade.yml` absent; not invented. `hourly-enhance.yml` left untouched
 - cloud index mention only: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU); no binaries uploaded
 - next: hamiltonian-incursion
