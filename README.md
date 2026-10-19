@@ -32,7 +32,7 @@ Enable Pages if needed: Settings → Pages → Deploy from branch `main` / root.
 |-------|-----------|--------|
 | GitHub Actions | `.github/workflows/hourly-enhance.yml` | Every hour at :17 UTC |
 | Grok Automation | Continuity Engine hourly pulse | `RRULE:FREQ=HOURLY` |
-| Speedway | [continuity-mesh-speedway](https://github.com/machackabook/continuity-mesh-speedway) last mirrored stage **352**; this waterfall hop **721** | `0 * * * *` |
+| Speedway | [continuity-mesh-speedway](https://github.com/machackabook/continuity-mesh-speedway) last mirrored stage **352**; this waterfall hop **731** | `0 * * * *` |
 | Loop | preserve → enhance → synthesize | Continuous |
 
 The hourly job:
@@ -40,7 +40,7 @@ The hourly job:
 2. Appends a line to `ledger/HOURLY.md`
 3. Commits & pushes as Continuity Engine · Golden Army
 
-`cascade.yml` is not in this tree. It is not invented here. `.github/workflows/hourly-enhance.yml` is the live cadence and was left untouched on hop 721.
+`cascade.yml` is not in this tree. It is not invented here. `.github/workflows/hourly-enhance.yml` is the live cadence and was left untouched on hop 731.
 
 ### Env check (no secrets)
 
@@ -54,24 +54,24 @@ command -v git && command -v bash
 test -f README.md && test -f docs/LEDGER-STAMP.md && echo stamp-ok
 ```
 
-Expected: git and bash present, stamp file readable, no secrets in the working tree. A green tree check is not a root attestation, not a Tailscale clearance, and not an ADB pair. Hop 721 does not claim a handset, router, or sparsebundle was rooted. Unknowns (pair-code, Tailscale key, SD mount path, device voiceprint) stay catalogued as absent. A found key is a stop, not a stamp. Missing keys are the correct state. This hop does not probe wireless debugging.
+Expected: git and bash present, stamp file readable, no secrets in the working tree. A green tree check is not a root attestation, not a Tailscale clearance, and not an ADB pair. Hop 731 does not claim a handset, router, or sparsebundle was rooted. Unknowns (pair-code, Tailscale key, SD mount path, device voiceprint) stay catalogued as absent. A found key is a stop, not a stamp. Missing keys are the correct state. This hop does not probe wireless debugging.
 
 Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU`). No binaries are uploaded from this hop.
 
 ## Mesh
 
-- **Speedway (this pulse):** [continuity-mesh-speedway](https://github.com/machackabook/continuity-mesh-speedway) stage 352 mirrored; hop 721 is the public stamp
+- **Speedway (this pulse):** [continuity-mesh-speedway](https://github.com/machackabook/continuity-mesh-speedway) stage 352 mirrored; hop 731 is the public stamp
 - **Paper ledger:** [tdoc-ledgertrove](https://github.com/machackabook/tdoc-ledgertrove) CYCLE-352
 - **First node (private):** [Nexus-Coordination-System](https://github.com/machackabook/Nexus-Coordination-System)
-- **Prior door:** [ENCLAVE-ADAM-REUNITED](https://github.com/machackabook/ENCLAVE-ADAM-REUNITED) hop 720 (2026-10-19T03:07Z) closed the prior seat in ring restart. Operator rotation seats this node. Not re-touched.
+- **Prior door:** [ENCLAVE-ADAM-REUNITED](https://github.com/machackabook/ENCLAVE-ADAM-REUNITED) hop 723 (2026-10-19T07:10Z) closed the prior seat. Operator rotation seats this node. Not re-touched.
 - **Related surfaces:** living-bibliography · Cryptic-Heartbeat · The-Hive · ENCLAVE-ADAM-REUNITED · gaia-visualizer · hamiltonian-incursion
 
 ## Waterfall
 
 Declared operator rotation (one repo per run; this hop follows it exactly):
 
-1. ENCLAVE-ADAM-REUNITED — hop 720 closed @ 2026-10-19T03:07Z. Named the ring restart. Not re-touched.
-2. continuity-engine-ssos — **721 this hop** (2026-10-19T03:12Z / 2026-10-18 22:12 CDT).
+1. ENCLAVE-ADAM-REUNITED — hop 723 closed @ 2026-10-19T07:10Z. Honored. Not re-touched.
+2. continuity-engine-ssos — **731 this hop** (2026-10-19T14:20Z / 2026-10-19 09:20 CDT).
 3. hamiltonian-incursion — next.
 4. The-Hive — not this run
 5. Cryptic-Heartbeat — not this run
@@ -79,14 +79,14 @@ Declared operator rotation (one repo per run; this hop follows it exactly):
 7. living-bibliography-continuity-engine — not this run
 8. continuity-ledger-cycle — not this run
 
-Hop 719 remains in prior stamps and is not rewritten. This hop refreshes the README waterfall after ENCLAVE-ADAM-REUNITED 720, leaves history intact, and hands the next cut to hamiltonian-incursion.
+Hop 721 remains in prior stamps and is not rewritten. This hop refreshes the README waterfall after the recent ring (ENCLAVE 723 → Cryptic 724 → Hive 725 → ledger-cycle 726 → gaia 730), leaves history intact, and hands the next cut to hamiltonian-incursion.
 
-## Waterfall receipt (hop 721)
+## Waterfall receipt (hop 731)
 
-- utc: 2026-10-19T03:12Z
-- cdt: 2026-10-18 22:12 CDT
-- prior closed the hour: ENCLAVE-ADAM-REUNITED hop 720 @ 2026-10-19T03:07Z
-- local prior: hop 719 @ 2026-10-18T22:07Z preserved; not rewritten
+- utc: 2026-10-19T14:20Z
+- cdt: 2026-10-19 09:20 CDT
+- prior closed the hour: continuity-ledger-cycle hop 726 @ 2026-10-19T10:07Z (ring progressed)
+- local prior: hop 721 @ 2026-10-19T03:12Z preserved; not rewritten
 - cascade: `.github/workflows/cascade.yml` absent; not invented. `hourly-enhance.yml` left untouched
 - cloud index mention only: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU); no binaries uploaded
 - next: hamiltonian-incursion
