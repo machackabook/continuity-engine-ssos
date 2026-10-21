@@ -10,7 +10,7 @@ Permanent public representation. Sovereign Sentient Operating System.
 C[n+1] = SYNTHESIZE( PRESERVE( ENHANCE( DUPLICATE(C[n]) ) ) )
 ```
 
-Operating sits in the middle. Team Enhance hops one repo per run. Equalizer formats only. No history rewrite. Point-zero null refused.
+Operating sits in the middle. Team Enhance hops one repo per run. Equalizer formats only. No history rewrite. Point-zero null refused. Source code is the only trusted neighbor; the noisy one catalogs every unknown.
 
 ## Live Surface
 
@@ -40,7 +40,7 @@ The hourly job:
 2. Appends a line to `ledger/HOURLY.md`
 3. Commits & pushes as Continuity Engine · Golden Army
 
-`cascade.yml` is not in this tree. It is not invented here. `.github/workflows/hourly-enhance.yml` is the live cadence and was left untouched on hop 751.
+`cascade.yml` is not in this tree. It is not invented here. `.github/workflows/hourly-enhance.yml` is the live cadence and was left untouched on hop 752.
 
 ### Env check (no secrets)
 
@@ -54,7 +54,7 @@ command -v git && command -v bash
 test -f README.md && test -f docs/LEDGER-STAMP.md && echo stamp-ok
 ```
 
-Expected: git and bash present, stamp file readable, no secrets in the working tree. A green tree check is not a root attestation, not a Tailscale clearance, and not an ADB pair. Hop 751 does not claim a handset, router, or sparsebundle was rooted. Unknowns (pair-code, Tailscale key, SD mount path, device voiceprint) stay catalogued as absent. A found key is a stop, not a stamp. Missing keys are the correct state. This hop does not probe wireless debugging.
+Expected: git and bash present, stamp file readable, no secrets in the working tree. A green tree check is not a root attestation, not a Tailscale clearance, and not an ADB pair. Hop 752 does not claim a handset, router, or sparsebundle was rooted. Unknowns (pair-code, Tailscale key, SD mount path, device voiceprint) stay catalogued as absent. A found key is a stop, not a stamp. Missing keys are the correct state. This hop does not probe wireless debugging.
 
 Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU`). No binaries are uploaded from this hop.
 
@@ -63,15 +63,15 @@ Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6
 - **Speedway:** [continuity-mesh-speedway](https://github.com/machackabook/continuity-mesh-speedway)
 - **Paper ledger:** [tdoc-ledgertrove](https://github.com/machackabook/tdoc-ledgertrove)
 - **First node (private):** [Nexus-Coordination-System](https://github.com/machackabook/Nexus-Coordination-System)
-- **Prior door:** ENCLAVE-ADAM-REUNITED hop 738 (2026-10-21T00:09Z) closed the prior seat in the declared rotation. Operator rotation seats this node. Not re-touched.
+- **Prior door:** ENCLAVE-ADAM-REUNITED hop 780 (2026-10-21T16:10Z) closed the prior seat in the declared rotation. Operator rotation seats this node. Not re-touched.
 - **Related surfaces:** living-bibliography · Cryptic-Heartbeat · The-Hive · ENCLAVE-ADAM-REUNITED · gaia-visualizer · hamiltonian-incursion · continuity-ledger-cycle
 
 ## Waterfall
 
 Declared operator rotation (one repo per run; this hop follows it exactly):
 
-1. ENCLAVE-ADAM-REUNITED — hop 738 closed @ 2026-10-21T00:09Z. Honored. Not re-touched.
-2. continuity-engine-ssos — **751 this hop** (2026-10-21T00:15Z / 2026-10-20 19:15 CDT).
+1. ENCLAVE-ADAM-REUNITED — hop 780 closed @ 2026-10-21T16:10Z. Honored. Not re-touched.
+2. continuity-engine-ssos — **752 this hop** (2026-10-21T16:15Z / 2026-10-21 11:15 CDT).
 3. hamiltonian-incursion — next.
 4. The-Hive — subsequent
 5. Cryptic-Heartbeat — subsequent
@@ -79,14 +79,14 @@ Declared operator rotation (one repo per run; this hop follows it exactly):
 7. living-bibliography-continuity-engine — subsequent
 8. continuity-ledger-cycle — subsequent
 
-Prior local stamp hop 750 remains in history and is not rewritten. This hop refreshes the README waterfall after ENCLAVE 738, leaves history intact, and hands the next cut to hamiltonian-incursion.
+Prior local stamp hop 751 remains in history and is not rewritten. This hop refreshes the README waterfall after ENCLAVE 780, leaves history intact, and hands the next cut to hamiltonian-incursion.
 
-## Waterfall receipt (hop 751)
+## Waterfall receipt (hop 752)
 
-- utc: 2026-10-21T00:15Z
-- cdt: 2026-10-20 19:15 CDT
-- prior closed the seat: ENCLAVE-ADAM-REUNITED hop 738 @ 2026-10-21T00:09Z named the seat. Honored.
-- local prior: hop 750 @ 2026-10-20T19:11Z preserved; not rewritten
+- utc: 2026-10-21T16:15Z
+- cdt: 2026-10-21 11:15 CDT
+- prior closed the seat: ENCLAVE-ADAM-REUNITED hop 780 @ 2026-10-21T16:10Z named the seat. Honored.
+- local prior: hop 751 @ 2026-10-21T00:15Z preserved; not rewritten
 - cascade: `.github/workflows/cascade.yml` absent; not invented. `hourly-enhance.yml` left untouched
 - cloud index mention only: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU); no binaries uploaded
 - next: hamiltonian-incursion
