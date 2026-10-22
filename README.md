@@ -40,7 +40,7 @@ The hourly job:
 2. Appends a line to `ledger/HOURLY.md`
 3. Commits & pushes as Continuity Engine · Golden Army
 
-`cascade.yml` is not in this tree. It is not invented here. `.github/workflows/hourly-enhance.yml` is the live cadence and was left untouched.
+`cascade.yml` is present and healthy (cron 53 * * * *, contents: read). Left intact this hop. `hourly-enhance.yml` left untouched.
 
 ### Env check (no secrets)
 
@@ -63,31 +63,30 @@ Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6
 - **Speedway:** [continuity-mesh-speedway](https://github.com/machackabook/continuity-mesh-speedway)
 - **Paper ledger:** [tdoc-ledgertrove](https://github.com/machackabook/tdoc-ledgertrove)
 - **First node (private):** [Nexus-Coordination-System](https://github.com/machackabook/Nexus-Coordination-System)
-- **Prior door:** The-Hive hop 793 (2026-10-22T04:07Z) closed the prior seat in the declared rotation. Operator rotation seats this node. Not re-touched.
 - **Related surfaces:** living-bibliography · Cryptic-Heartbeat · The-Hive · ENCLAVE-ADAM-REUNITED · gaia-visualizer · hamiltonian-incursion · continuity-ledger-cycle
 
 ## Waterfall
 
 Declared operator rotation (one repo per run; this hop follows it exactly):
 
-1. ENCLAVE-ADAM-REUNITED — hop 793 closed @ 2026-10-22T04:11Z. Honored. Not re-touched.
-2. Cryptic-Heartbeat — hop 792 closed. Not re-touched.
-3. The-Hive — hop 793 closed @ 2026-10-22T04:07Z. Honored. Not re-touched.
-4. continuity-ledger-cycle — hop 789 closed. Not re-touched.
-5. continuity-engine-ssos — **794 this hop** (2026-10-22T05:07Z / 2026-10-22 00:07 CDT).
-6. hamiltonian-incursion — next.
-7. gaia-visualizer — subsequent
-8. living-bibliography-continuity-engine — subsequent
+1. ENCLAVE-ADAM-REUNITED — hop 801 closed 2026-10-22T19:07Z. Honored. Not re-touched.
+2. Cryptic-Heartbeat — hop 802 closed 2026-10-22T20:07Z. Not re-touched.
+3. The-Hive — hop 804 closed 2026-10-22T21:15Z. Honored. Not re-touched.
+4. continuity-ledger-cycle — hop 804 closed 2026-10-22T21:08Z. Honored. Not re-touched.
+5. gaia-visualizer — hop 798 closed 2026-10-22T21:10Z. Not re-touched.
+6. living-bibliography-continuity-engine — hop 800 closed 2026-10-22T18:08Z. Not re-touched.
+7. continuity-engine-ssos — **805 this hop** (2026-10-22T21:20Z / 2026-10-22 16:20 CDT).
+8. hamiltonian-incursion — next.
 
-Prior local stamp hop 754 remains in history and is not rewritten. This hop refreshes the README waterfall after The-Hive 793, leaves history intact, and hands the next cut to hamiltonian-incursion.
+Prior local stamp hop 798 remains in history and is not rewritten. This hop refreshes the README waterfall after continuity-ledger-cycle 804, leaves history intact, and hands the next cut to hamiltonian-incursion.
 
-## Waterfall receipt (hop 794)
+## Waterfall receipt (hop 805)
 
-- utc: 2026-10-22T05:07Z
-- cdt: 2026-10-22 00:07 CDT
-- prior closed the seat: The-Hive hop 793 @ 2026-10-22T04:07Z named the seat. Honored.
-- local prior: hop 754 @ 2026-10-22T01:14Z preserved; not rewritten
-- cascade: `.github/workflows/cascade.yml` absent; not invented. `hourly-enhance.yml` left untouched
+- utc: 2026-10-22T21:20Z
+- cdt: 2026-10-22 16:20 CDT
+- prior closed the seat: continuity-ledger-cycle hop 804 @ 2026-10-22T21:08Z named the seat. Honored.
+- local prior: hop 798 @ 2026-10-22T13:14Z preserved; not rewritten
+- cascade: `.github/workflows/cascade.yml` left intact (cron `53 * * * *`, contents: read). hourly-enhance.yml left untouched
 - cloud index mention only: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU); no binaries uploaded
 - next: hamiltonian-incursion
 
