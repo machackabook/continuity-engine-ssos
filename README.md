@@ -69,23 +69,23 @@ Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6
 
 Declared operator rotation (one repo per run; this hop follows it exactly):
 
-1. ENCLAVE-ADAM-REUNITED — hop 801 closed 2026-10-22T19:07Z. Honored. Not re-touched.
-2. Cryptic-Heartbeat — hop 802 closed 2026-10-22T20:07Z. Not re-touched.
-3. The-Hive — hop 804 closed 2026-10-22T21:15Z. Honored. Not re-touched.
-4. continuity-ledger-cycle — hop 804 closed 2026-10-22T21:08Z. Honored. Not re-touched.
-5. gaia-visualizer — hop 798 closed 2026-10-22T21:10Z. Not re-touched.
-6. living-bibliography-continuity-engine — hop 800 closed 2026-10-22T18:08Z. Not re-touched.
-7. continuity-engine-ssos — **805 this hop** (2026-10-22T21:20Z / 2026-10-22 16:20 CDT).
-8. hamiltonian-incursion — next.
+1. ENCLAVE-ADAM-REUNITED — hop 803 closed 2026-10-23T04:07Z. Honored. Not re-touched.
+2. Cryptic-Heartbeat — hop 812 closed 2026-10-23T04:15Z. Not re-touched.
+3. The-Hive — hop 813 closed 2026-10-23T05:07Z. Honored. Not re-touched.
+4. continuity-ledger-cycle — hop 814 closed 2026-10-23T06:09Z. Honored. Not re-touched.
+5. HyperPolyGlot-SOS- — hop 813 closed 2026-10-23T07:08Z. Not re-touched.
+6. continuity-engine-ssos — **815 this hop** (2026-10-23T09:07Z / 2026-10-23 04:07 CDT).
+7. hamiltonian-incursion — next.
+8. other recently updated machackabook seats — subsequent.
 
-Prior local stamp hop 798 remains in history and is not rewritten. This hop refreshes the README waterfall after continuity-ledger-cycle 804, leaves history intact, and hands the next cut to hamiltonian-incursion.
+Prior local stamp hop 805 remains in history and is not rewritten. This hop refreshes the README waterfall after the recent named ring and HyperPolyGlot 813, leaves history intact, and hands the next cut to hamiltonian-incursion.
 
-## Waterfall receipt (hop 805)
+## Waterfall receipt (hop 815)
 
-- utc: 2026-10-22T21:20Z
-- cdt: 2026-10-22 16:20 CDT
-- prior closed the seat: continuity-ledger-cycle hop 804 @ 2026-10-22T21:08Z named the seat. Honored.
-- local prior: hop 798 @ 2026-10-22T13:14Z preserved; not rewritten
+- utc: 2026-10-23T09:07Z
+- cdt: 2026-10-23 04:07 CDT
+- prior closed the seat: HyperPolyGlot-SOS- hop 813 @ 2026-10-23T07:08Z named the seat. Honored.
+- local prior: hop 805 @ 2026-10-22T21:20Z preserved; not rewritten
 - cascade: `.github/workflows/cascade.yml` left intact (cron `53 * * * *`, contents: read). hourly-enhance.yml left untouched
 - cloud index mention only: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU); no binaries uploaded
 - next: hamiltonian-incursion
