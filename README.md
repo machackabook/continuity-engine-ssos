@@ -54,7 +54,7 @@ command -v git && command -v bash
 test -f README.md && test -f docs/LEDGER-STAMP.md && echo stamp-ok
 ```
 
-Expected: git and bash present, stamp file readable, no secrets in the working tree. A green tree check is not a root attestation, not a Tailscale clearance, and not an ADB pair. This hop does not claim a handset, router, or sparsebundle was rooted. Unknowns (pair-code, Tailscale key, SD mount path, device voiceprint) stay catalogued as absent. A found key is a stop, not a stamp. Missing keys are the correct state. This hop does not probe wireless debugging.
+Expected: git and bash present, stamp file readable, no secrets in the working tree. A green tree check is not a root attestation, not a Tailscale clearance, and not an ADB pair. This hop does not claim a handset, router, or sparsebundle was rooted. Unknowns (pair-code, Tailscale key, SD mount path, device voiceprint) stay catalogued as absent. A found key is a stop, not a stamp. Missing keys are the correct state. This hop does not probe wireless debugging and does not open a Tailscale socket.
 
 Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU`). No binaries are uploaded from this hop.
 
@@ -69,23 +69,23 @@ Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6
 
 Declared operator rotation (one repo per run; this hop follows it exactly):
 
-1. ENCLAVE-ADAM-REUNITED — hop 835 closed @ 2026-10-24T16:10Z. Honored. Not re-touched.
-2. continuity-engine-ssos — **836 this hop** (2026-10-24T16:16Z / 2026-10-24 11:16 CDT).
-3. hamiltonian-incursion — next.
-4. The-Hive — subsequent.
-5. Cryptic-Heartbeat — hop 835 closed. Not re-touched.
-6. gaia-visualizer — subsequent.
-7. living-bibliography-continuity-engine — subsequent.
-8. continuity-ledger-cycle — subsequent.
+1. ENCLAVE-ADAM-REUNITED — hop 835 closed. Not re-touched.
+2. Cryptic-Heartbeat — hop 835 closed. Not re-touched.
+3. The-Hive — hop 836 closed. Not re-touched.
+4. continuity-ledger-cycle — hop 837 closed @ 2026-10-24T19:08Z. Honored. Not re-touched.
+5. continuity-engine-ssos — **838 this hop** (2026-10-24T19:12Z / 2026-10-24 14:12 CDT).
+6. hamiltonian-incursion — next.
+7. gaia-visualizer — subsequent.
+8. living-bibliography-continuity-engine — subsequent.
 
-Prior local stamp hop 827 remains in history and is not rewritten. This hop refreshes the README waterfall after ENCLAVE-ADAM-REUNITED 835, leaves history intact, and hands the next cut to hamiltonian-incursion.
+Prior local stamp hop 836 remains in history and is not rewritten. This hop refreshes the README waterfall after continuity-ledger-cycle 837, leaves history intact, and hands the next cut to hamiltonian-incursion.
 
-## Waterfall receipt (hop 836)
+## Waterfall receipt (hop 838)
 
-- utc: 2026-10-24T16:16Z
-- cdt: 2026-10-24 11:16 CDT
-- prior closed the seat: ENCLAVE-ADAM-REUNITED hop 835 @ 2026-10-24T16:10Z named the seat. Honored.
-- local prior: hop 827 @ 2026-10-24T05:07Z preserved; not rewritten
+- utc: 2026-10-24T19:12Z
+- cdt: 2026-10-24 14:12 CDT
+- prior closed the seat: continuity-ledger-cycle hop 837 @ 2026-10-24T19:08Z named the seat. Honored.
+- local prior: hop 836 @ 2026-10-24T16:16Z preserved; not rewritten
 - cascade: `.github/workflows/cascade.yml` left intact (cron `53 * * * *`, contents: read). hourly-enhance.yml left untouched
 - cloud index mention only: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU); no binaries uploaded
 - next: hamiltonian-incursion
