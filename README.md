@@ -69,27 +69,26 @@ Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6
 
 Declared operator rotation (one repo per run; this hop follows it exactly):
 
-1. ENCLAVE-ADAM-REUNITED — hop 803 closed 2026-10-23T04:07Z. Honored. Not re-touched.
-2. Cryptic-Heartbeat — hop 812 closed 2026-10-23T04:15Z. Not re-touched.
-3. The-Hive — hop 813 closed 2026-10-23T05:07Z. Honored. Not re-touched.
-4. continuity-ledger-cycle — hop 814 closed 2026-10-23T06:09Z. Honored. Not re-touched.
-5. gaia-visualizer — hop 817 closed 2026-10-23T16:10Z. Not re-touched.
-6. living-bibliography-continuity-engine — hop 818 closed 2026-10-23T16:15Z. Not re-touched.
-7. continuity-engine-ssos — **819 this hop** (2026-10-23T17:07Z / 2026-10-23 12:07 CDT).
+1. ENCLAVE-ADAM-REUNITED — hop 824 closed 2026-10-23T21:15Z. Honored. Not re-touched.
+2. Cryptic-Heartbeat — hop 823 closed 2026-10-23T20:09Z. Not re-touched.
+3. The-Hive — hop 820 closed 2026-10-23T16:20Z. Honored. Not re-touched.
+4. continuity-ledger-cycle — hop 821 closed 2026-10-23T17:07Z. Honored. Not re-touched.
+5. gaia-visualizer — hop 824 closed 2026-10-23T23:07Z. Not re-touched.
+6. living-bibliography-continuity-engine — hop 825 closed 2026-10-24T00:11Z. Not re-touched.
+7. continuity-engine-ssos — **826 this hop** (2026-10-24T00:12Z / 2026-10-23 19:12 CDT).
 8. hamiltonian-incursion — next.
 
-Prior local stamp hop 815 remains in history and is not rewritten. This hop refreshes the README waterfall after living-bibliography 818 and gaia-visualizer 817 kernel pin, re-pins the full update(t) from current chat, leaves history intact, and hands the next cut to hamiltonian-incursion.
+Prior local stamp hop 819 remains in history and is not rewritten. This hop refreshes the README waterfall after living-bibliography 825, leaves history intact, and hands the next cut to hamiltonian-incursion.
 
-## Waterfall receipt (hop 819)
+## Waterfall receipt (hop 826)
 
-- utc: 2026-10-23T17:07Z
-- cdt: 2026-10-23 12:07 CDT
-- prior closed the seat: living-bibliography-continuity-engine hop 818 @ 2026-10-23T16:15Z named the seat. Honored.
-- local prior: hop 815 @ 2026-10-23T09:07Z preserved; not rewritten
+- utc: 2026-10-24T00:12Z
+- cdt: 2026-10-23 19:12 CDT
+- prior closed the seat: living-bibliography-continuity-engine hop 825 @ 2026-10-24T00:11Z named the seat. Honored.
+- local prior: hop 819 @ 2026-10-23T17:07Z preserved; not rewritten
 - cascade: `.github/workflows/cascade.yml` left intact (cron `53 * * * *`, contents: read). hourly-enhance.yml left untouched
 - cloud index mention only: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU); no binaries uploaded
 - next: hamiltonian-incursion
-- kernel: full update(t) re-pinned from current chat paste (hash beec41f1). Paste not rewritten.
 
 ## Role
 
