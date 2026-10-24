@@ -69,23 +69,23 @@ Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6
 
 Declared operator rotation (one repo per run; this hop follows it exactly):
 
-1. ENCLAVE-ADAM-REUNITED — hop 825 closed. Honored. Not re-touched.
-2. Cryptic-Heartbeat — hop 829 closed. Not re-touched.
-3. The-Hive — hop 828 closed. Honored. Not re-touched.
-4. continuity-ledger-cycle — hop 829 closed. Honored. Not re-touched.
-5. gaia-visualizer — hop 827 closed. Not re-touched.
-6. living-bibliography-continuity-engine — hop 825 closed. Not re-touched.
-7. continuity-engine-ssos — **827 this hop** (2026-10-24T05:07Z / 2026-10-24 00:07 CDT).
-8. hamiltonian-incursion — next.
+1. ENCLAVE-ADAM-REUNITED — hop 835 closed @ 2026-10-24T16:10Z. Honored. Not re-touched.
+2. continuity-engine-ssos — **836 this hop** (2026-10-24T16:16Z / 2026-10-24 11:16 CDT).
+3. hamiltonian-incursion — next.
+4. The-Hive — subsequent.
+5. Cryptic-Heartbeat — hop 835 closed. Not re-touched.
+6. gaia-visualizer — subsequent.
+7. living-bibliography-continuity-engine — subsequent.
+8. continuity-ledger-cycle — subsequent.
 
-Prior local stamp hop 826 remains in history and is not rewritten. This hop refreshes the README waterfall after gaia-visualizer 827, leaves history intact, and hands the next cut to hamiltonian-incursion.
+Prior local stamp hop 827 remains in history and is not rewritten. This hop refreshes the README waterfall after ENCLAVE-ADAM-REUNITED 835, leaves history intact, and hands the next cut to hamiltonian-incursion.
 
-## Waterfall receipt (hop 827)
+## Waterfall receipt (hop 836)
 
-- utc: 2026-10-24T05:07Z
-- cdt: 2026-10-24 00:07 CDT
-- prior closed the seat: gaia-visualizer hop 827 @ 2026-10-24T04:06Z named the seat. Honored.
-- local prior: hop 826 @ 2026-10-24T00:12Z preserved; not rewritten
+- utc: 2026-10-24T16:16Z
+- cdt: 2026-10-24 11:16 CDT
+- prior closed the seat: ENCLAVE-ADAM-REUNITED hop 835 @ 2026-10-24T16:10Z named the seat. Honored.
+- local prior: hop 827 @ 2026-10-24T05:07Z preserved; not rewritten
 - cascade: `.github/workflows/cascade.yml` left intact (cron `53 * * * *`, contents: read). hourly-enhance.yml left untouched
 - cloud index mention only: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU); no binaries uploaded
 - next: hamiltonian-incursion
