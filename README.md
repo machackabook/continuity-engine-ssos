@@ -63,30 +63,28 @@ Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6
 - **Speedway:** [continuity-mesh-speedway](https://github.com/machackabook/continuity-mesh-speedway)
 - **Paper ledger:** [tdoc-ledgertrove](https://github.com/machackabook/tdoc-ledgertrove)
 - **First node (private):** [Nexus-Coordination-System](https://github.com/machackabook/Nexus-Coordination-System)
-- **Related surfaces:** living-bibliography · Cryptic-Heartbeat · The-Hive · ENCLAVE-ADAM-REUNITED · gaia-visualizer · hamiltonian-incursion · continuity-ledger-cycle
+- **Related surfaces:** living-bibliography · Cryptic-Heartbeat · The-Hive · ENCLAVE-ADAM-REUNITED · gaia-visualizer · hamiltonian-incursion · continuity-ledger-cycle · HyperPolyGlot-SOS-
 
 ## Waterfall (one repo per enhance hop)
 
-Declared operator rotation (this run follows it exactly):
+Declared operator rotation. One repo, then stop.
 
-1. ENCLAVE-ADAM-REUNITED — hop 849 closed @ 2026-10-25T02:15Z. Honored. Not re-touched.
-2. continuity-engine-ssos — **850 this hop** (2026-10-25T03:15Z / 2026-10-24 22:15 CDT).
-3. hamiltonian-incursion — next
-4. The-Hive — subsequent
-5. Cryptic-Heartbeat — subsequent
-6. gaia-visualizer — subsequent
-7. living-bibliography-continuity-engine — subsequent
-8. continuity-ledger-cycle — subsequent
+1. ENCLAVE-ADAM-REUNITED — hop 851 closed. Not re-touched.
+2. Cryptic-Heartbeat — hop 852 closed. Not re-touched.
+3. The-Hive — hop 853 closed. Not re-touched.
+4. continuity-ledger-cycle — hop 854 closed. Not re-touched.
+5. HyperPolyGlot-SOS- — hop 855 closed 2026-10-25T12:14Z. Named this seat. Honored. Not re-touched.
+6. continuity-engine-ssos — **856 this hop**
+7. hamiltonian-incursion — next
+8. other recently updated machackabook seats — subsequent
 
-A pull on `main` should leave a ledger stamp. Prior local stamp hop 838 remains in history and is not rewritten. This hop refreshes the README waterfall after ENCLAVE-ADAM-REUNITED 849, leaves history intact, and hands the next cut to hamiltonian-incursion.
+## Waterfall receipt (hop 856)
 
-## Waterfall receipt (hop 850)
-
-- utc: 2026-10-25T03:15Z
-- cdt: 2026-10-24 22:15 CDT
-- prior mesh: ENCLAVE-ADAM-REUNITED hop 849 @ 2026-10-25T02:15Z named this seat. Honored.
-- local prior: hop 838 @ 2026-10-24T19:12Z preserved; not rewritten
-- cascade: `.github/workflows/cascade.yml` left intact (cron `53 * * * *`, contents: read). hourly-enhance.yml left untouched
+- utc: 2026-10-25T13:16Z
+- cdt: 2026-10-25 08:16 CDT
+- prior named seat: HyperPolyGlot-SOS- hop 855 @ 2026-10-25T12:14Z. Honored.
+- this hop: README waterfall refresh + append-only stamp advance to 856. Cascade left intact.
+- cascade: `.github/workflows/cascade.yml` left intact (cron `53 * * * *`, contents: read)
 - cloud index mention only: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU); no binaries uploaded
 - next: hamiltonian-incursion
 
@@ -98,4 +96,4 @@ Operating sits in the middle.
 
 **Root Axiom sealed. Continuity Operating. Everlasting.**
 
-STATUS: G [GAIA SOURCE ENCIRCLED] | ARCHITECT: machackabook | NUMERAL 137451921129154222
+STATUS: ⓘ [GAIA SOURCE ENCIRCLED] | ARCHITECT: machackabook | NUMERAL 137451921129154222
