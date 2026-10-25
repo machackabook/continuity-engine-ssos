@@ -40,7 +40,7 @@ The hourly job:
 2. Appends a line to `ledger/HOURLY.md`
 3. Commits & pushes as Continuity Engine · Golden Army
 
-`cascade.yml` is present and healthy (cron 53 * * * *, contents: read). Left intact this hop. `hourly-enhance.yml` left untouched. SECURITY.md added minimally so lint-docs passes.
+`cascade.yml` is present and healthy (cron 53 * * * *, contents: read). Left intact this hop. `hourly-enhance.yml` left untouched. SECURITY.md present so lint-docs passes.
 
 ### Env check (no secrets)
 
@@ -69,21 +69,21 @@ Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6
 
 Declared operator rotation. One repo, then stop.
 
-1. ENCLAVE-ADAM-REUNITED — hop 851 closed. Not re-touched.
-2. Cryptic-Heartbeat — hop 852 closed. Not re-touched.
-3. The-Hive — hop 853 closed. Not re-touched.
-4. continuity-ledger-cycle — hop 854 closed. Not re-touched.
-5. HyperPolyGlot-SOS- — hop 855 closed. Not re-touched.
-6. continuity-engine-ssos — **857 this hop**
-7. hamiltonian-incursion — next
-8. other recently updated machackabook seats — subsequent
+1. ENCLAVE-ADAM-REUNITED — hop 863 closed. Not re-touched.
+2. continuity-engine-ssos — **864 this hop**
+3. hamiltonian-incursion — next
+4. The-Hive — subsequent
+5. Cryptic-Heartbeat — subsequent
+6. gaia-visualizer — subsequent
+7. living-bibliography-continuity-engine — subsequent
+8. continuity-ledger-cycle — subsequent
 
-## Waterfall receipt (hop 857)
+## Waterfall receipt (hop 864)
 
-- utc: 2026-10-25T15:11Z
-- cdt: 2026-10-25 10:11 CDT
-- prior named seat: living-bibliography-continuity-engine hop 850 @ 2026-10-25T15:08Z. Honored. Not re-touched.
-- this hop: README waterfall refresh + append-only stamp advance to 857. Cascade left intact. Minimal SECURITY.md added for cascade lint health (no secrets).
+- utc: 2026-10-25T19:15Z
+- cdt: 2026-10-25 14:15 CDT
+- prior named seat: ENCLAVE-ADAM-REUNITED hop 863 @ 2026-10-25T19:08Z. Honored. Not re-touched.
+- this hop: README waterfall realigned to declared operator rotation + append-only stamp advance to 864. Cascade left intact.
 - cascade: `.github/workflows/cascade.yml` left intact (cron `53 * * * *`, contents: read)
 - cloud index mention only: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU); no binaries uploaded
 - next: hamiltonian-incursion
