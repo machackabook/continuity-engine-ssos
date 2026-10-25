@@ -40,7 +40,7 @@ The hourly job:
 2. Appends a line to `ledger/HOURLY.md`
 3. Commits & pushes as Continuity Engine · Golden Army
 
-`cascade.yml` is present and healthy (cron 53 * * * *, contents: read). Left intact this hop. `hourly-enhance.yml` left untouched.
+`cascade.yml` is present and healthy (cron 53 * * * *, contents: read). Left intact this hop. `hourly-enhance.yml` left untouched. SECURITY.md added minimally so lint-docs passes.
 
 ### Env check (no secrets)
 
@@ -73,17 +73,17 @@ Declared operator rotation. One repo, then stop.
 2. Cryptic-Heartbeat — hop 852 closed. Not re-touched.
 3. The-Hive — hop 853 closed. Not re-touched.
 4. continuity-ledger-cycle — hop 854 closed. Not re-touched.
-5. HyperPolyGlot-SOS- — hop 855 closed 2026-10-25T12:14Z. Named this seat. Honored. Not re-touched.
-6. continuity-engine-ssos — **856 this hop**
+5. HyperPolyGlot-SOS- — hop 855 closed. Not re-touched.
+6. continuity-engine-ssos — **857 this hop**
 7. hamiltonian-incursion — next
 8. other recently updated machackabook seats — subsequent
 
-## Waterfall receipt (hop 856)
+## Waterfall receipt (hop 857)
 
-- utc: 2026-10-25T13:16Z
-- cdt: 2026-10-25 08:16 CDT
-- prior named seat: HyperPolyGlot-SOS- hop 855 @ 2026-10-25T12:14Z. Honored.
-- this hop: README waterfall refresh + append-only stamp advance to 856. Cascade left intact.
+- utc: 2026-10-25T15:11Z
+- cdt: 2026-10-25 10:11 CDT
+- prior named seat: living-bibliography-continuity-engine hop 850 @ 2026-10-25T15:08Z. Honored. Not re-touched.
+- this hop: README waterfall refresh + append-only stamp advance to 857. Cascade left intact. Minimal SECURITY.md added for cascade lint health (no secrets).
 - cascade: `.github/workflows/cascade.yml` left intact (cron `53 * * * *`, contents: read)
 - cloud index mention only: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU); no binaries uploaded
 - next: hamiltonian-incursion
