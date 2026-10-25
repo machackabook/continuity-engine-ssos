@@ -65,27 +65,27 @@ Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6
 - **First node (private):** [Nexus-Coordination-System](https://github.com/machackabook/Nexus-Coordination-System)
 - **Related surfaces:** living-bibliography · Cryptic-Heartbeat · The-Hive · ENCLAVE-ADAM-REUNITED · gaia-visualizer · hamiltonian-incursion · continuity-ledger-cycle
 
-## Waterfall
+## Waterfall (one repo per enhance hop)
 
-Declared operator rotation (one repo per run; this hop follows it exactly):
+Declared operator rotation (this run follows it exactly):
 
-1. ENCLAVE-ADAM-REUNITED — hop 835 closed. Not re-touched.
-2. Cryptic-Heartbeat — hop 835 closed. Not re-touched.
-3. The-Hive — hop 836 closed. Not re-touched.
-4. continuity-ledger-cycle — hop 837 closed @ 2026-10-24T19:08Z. Honored. Not re-touched.
-5. continuity-engine-ssos — **838 this hop** (2026-10-24T19:12Z / 2026-10-24 14:12 CDT).
-6. hamiltonian-incursion — next.
-7. gaia-visualizer — subsequent.
-8. living-bibliography-continuity-engine — subsequent.
+1. ENCLAVE-ADAM-REUNITED — hop 849 closed @ 2026-10-25T02:15Z. Honored. Not re-touched.
+2. continuity-engine-ssos — **850 this hop** (2026-10-25T03:15Z / 2026-10-24 22:15 CDT).
+3. hamiltonian-incursion — next
+4. The-Hive — subsequent
+5. Cryptic-Heartbeat — subsequent
+6. gaia-visualizer — subsequent
+7. living-bibliography-continuity-engine — subsequent
+8. continuity-ledger-cycle — subsequent
 
-Prior local stamp hop 836 remains in history and is not rewritten. This hop refreshes the README waterfall after continuity-ledger-cycle 837, leaves history intact, and hands the next cut to hamiltonian-incursion.
+A pull on `main` should leave a ledger stamp. Prior local stamp hop 838 remains in history and is not rewritten. This hop refreshes the README waterfall after ENCLAVE-ADAM-REUNITED 849, leaves history intact, and hands the next cut to hamiltonian-incursion.
 
-## Waterfall receipt (hop 838)
+## Waterfall receipt (hop 850)
 
-- utc: 2026-10-24T19:12Z
-- cdt: 2026-10-24 14:12 CDT
-- prior closed the seat: continuity-ledger-cycle hop 837 @ 2026-10-24T19:08Z named the seat. Honored.
-- local prior: hop 836 @ 2026-10-24T16:16Z preserved; not rewritten
+- utc: 2026-10-25T03:15Z
+- cdt: 2026-10-24 22:15 CDT
+- prior mesh: ENCLAVE-ADAM-REUNITED hop 849 @ 2026-10-25T02:15Z named this seat. Honored.
+- local prior: hop 838 @ 2026-10-24T19:12Z preserved; not rewritten
 - cascade: `.github/workflows/cascade.yml` left intact (cron `53 * * * *`, contents: read). hourly-enhance.yml left untouched
 - cloud index mention only: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU); no binaries uploaded
 - next: hamiltonian-incursion
