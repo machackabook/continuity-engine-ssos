@@ -69,8 +69,8 @@ Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6
 
 Declared operator rotation. One repo, then stop.
 
-1. ENCLAVE-ADAM-REUNITED — hop 863 closed. Not re-touched.
-2. continuity-engine-ssos — **864 this hop**
+1. ENCLAVE-ADAM-REUNITED — hop 868 closed @ 2026-10-26T00:22Z. Honored. Named this seat. Not re-touched.
+2. continuity-engine-ssos — **869 this hop**
 3. hamiltonian-incursion — next
 4. The-Hive — subsequent
 5. Cryptic-Heartbeat — subsequent
@@ -78,12 +78,12 @@ Declared operator rotation. One repo, then stop.
 7. living-bibliography-continuity-engine — subsequent
 8. continuity-ledger-cycle — subsequent
 
-## Waterfall receipt (hop 864)
+## Waterfall receipt (hop 869)
 
-- utc: 2026-10-25T19:15Z
-- cdt: 2026-10-25 14:15 CDT
-- prior named seat: ENCLAVE-ADAM-REUNITED hop 863 @ 2026-10-25T19:08Z. Honored. Not re-touched.
-- this hop: README waterfall realigned to declared operator rotation + append-only stamp advance to 864. Cascade left intact.
+- utc: 2026-10-26T01:13Z
+- cdt: 2026-10-25 20:13 CDT
+- prior named seat: ENCLAVE-ADAM-REUNITED hop 868 @ 2026-10-26T00:22Z. Honored. Not re-touched.
+- this hop: README waterfall realigned to declared operator rotation + append-only stamp advance to 869. Cascade left intact.
 - cascade: `.github/workflows/cascade.yml` left intact (cron `53 * * * *`, contents: read)
 - cloud index mention only: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU); no binaries uploaded
 - next: hamiltonian-incursion
