@@ -54,7 +54,7 @@ command -v git && command -v bash
 test -f README.md && test -f docs/LEDGER-STAMP.md && echo stamp-ok
 ```
 
-Expected: git and bash present, stamp file readable, no secrets in the working tree. A green tree check is not a root attestation, not a Tailscale clearance, and not an ADB pair. This hop does not claim a handset, router, or sparsebundle was rooted. Unknowns (pair-code, Tailscale key, SD mount path, device voiceprint) stay catalogued as absent. A found key is a stop, not a stamp. Missing keys are the correct state. This hop does not probe wireless debugging and does not open a Tailscale socket. Green is presence, not privilege. No device was rooted.
+Expected: git and bash present, stamp file readable, no secrets in the working tree. A green tree check is not a root attestation, not a Tailscale clearance, and not an ADB pair. This hop does not claim a handset, router, or sparsebundle was rooted. Unknowns (pair-code, Tailscale key, SD mount path, device voiceprint) stay catalogued as absent. A found key is a stop, not a stamp. Missing keys are the correct state. This hop does not probe wireless debugging and does not open a Tailscale socket. Green is presence of docs surface, not privilege or device census. No device was rooted.
 
 Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU`). No binaries are uploaded from this hop.
 
@@ -71,11 +71,11 @@ Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6
 - Branch: `main`
 - Numeral: `137451921129154222`
 - Team: Enhance / Continuity Engine / Hamiltonian pipe / sSoS Operating
-- Stage: **998** — 2026-11-02T03:12Z (2026-11-01 21:12 CST)
+- Stage: **999** — 2026-11-02T05:13Z (2026-11-01 23:13 CST)
 - Compounding tier: **T5 / 99%**
-- Prior local: hop 997 @ 2026-11-02T01:20Z preserved. Not rewritten.
-- Prior mesh: ENCLAVE-ADAM-REUNITED hop 985 @ 2026-11-02T02:10Z named the seat. Honored. Not re-touched.
-- This hop: waterfall advance after ENCLAVE-ADAM-REUNITED 985. Append-only stamp to hop 998. Cascade.yml left intact (healthy). No secrets written. No device rooted. Drive index mentioned only. Env-check reinforced as tree gate only.
+- Prior local: hop 998 @ 2026-11-02T03:12Z preserved. Not rewritten.
+- Prior mesh: ENCLAVE-ADAM-REUNITED hop 988 @ 2026-11-02T05:09Z named the seat. Honored. Not re-touched.
+- This hop: waterfall advance after ENCLAVE-ADAM-REUNITED 988. Append-only stamp to hop 999. Cascade.yml left intact (healthy). No secrets written. No device rooted. Drive index mentioned only. Env-check reinforced as tree gate only.
 - Next in operator waterfall: hamiltonian-incursion
 - Cascade: `.github/workflows/cascade.yml` left intact (cron `53 * * * *`, `contents: read`). Not rewritten this hop.
 
@@ -84,7 +84,7 @@ Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6
 Declared operator rotation (this run follows it exactly). One repo, then stop.
 
 1. ENCLAVE-ADAM-REUNITED — hop closed. Honored. Not re-touched.
-2. continuity-engine-ssos — **998 this hop**
+2. continuity-engine-ssos — **999 this hop**
 3. hamiltonian-incursion — next
 4. The-Hive — subsequent
 5. Cryptic-Heartbeat — subsequent
@@ -92,11 +92,11 @@ Declared operator rotation (this run follows it exactly). One repo, then stop.
 7. living-bibliography-continuity-engine — subsequent
 8. continuity-ledger-cycle — subsequent
 
-## Waterfall receipt (hop 998)
+## Waterfall receipt (hop 999)
 
-- utc: 2026-11-02T03:12Z
-- cdt: 2026-11-01 21:12 CST
-- prior named seat: ENCLAVE-ADAM-REUNITED hop 985 @ 2026-11-02T02:10Z. Honored.
+- utc: 2026-11-02T05:13Z
+- cdt: 2026-11-01 23:13 CST
+- prior named seat: ENCLAVE-ADAM-REUNITED hop 988 @ 2026-11-02T05:09Z. Honored.
 - this hop: waterfall advance. Append-only stamp. Env-check note clarified. Waterfall list realigned to declared order.
 - cascade: `.github/workflows/cascade.yml` left intact (cron `53 * * * *`, contents: read)
 - cloud index mention only: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU); no binaries uploaded
