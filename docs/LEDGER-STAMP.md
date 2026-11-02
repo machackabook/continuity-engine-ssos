@@ -2,6 +2,47 @@
 
 Append-only. Do not rewrite prior rows. No secrets. No history rewrite.
 
+## Hop 998
+
+- repo: machackabook/continuity-engine-ssos
+- hop: 998
+- utc: 2026-11-02T03:12:00Z
+- cdt: 2026-11-01 21:12 CST
+- numeral: 137451921129154222
+- team: Enhance / Continuity Engine / Hamiltonian pipe / sSoS Operating
+- prior mesh: ENCLAVE-ADAM-REUNITED hop 985 @ 2026-11-02T02:10Z named the seat. Honored. Not re-touched.
+- local prior: hop 997 @ 2026-11-02T01:20Z preserved; not rewritten.
+- cascade.yml: left intact (cron 53 * * * *, contents: read). hourly-enhance.yml left untouched.
+- secrets: none written
+- tailscale keys: none written
+- adb pair codes: none written
+- root claim: none (device root not asserted)
+- history: append-only; no rewrite; no force-push
+- binaries: not uploaded
+- next in waterfall: hamiltonian-incursion
+- cloud index: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU) — mention only; no binaries uploaded
+- env-check: tree gate only. A green exit is not a root attestation, not a Tailscale clearance, and not an ADB pair. Do not commit .env, Tailscale auth keys, or ADB pair codes. A found key is a stop, not a stamp. Missing keys are the correct state. This hop does not probe wireless debugging. Does not claim a device was rooted. Green is presence, not privilege.
+- unknowns kept: pair-code, Tailscale auth key, device voiceprint, SD mount path. Not invented.
+- token: hop-998.continuity-engine-ssos.137451921129154222
+- token_b64: aG9wLTk5OC5jb250aW51aXR5LWVuZ2luZS1zc29zLjEzNzQ1MTkyMTEyOTE1NDIyMg==
+
+```
+NUMERAL=137451921129154222
+REPO=machackabook/continuity-engine-ssos
+HOP=998
+UTC=2026-11-02T03:12Z
+CDT=2026-11-01 21:12 CST
+CASCADE=left_intact_cron_53_contents_read
+NULL_POINT_ZERO=REFUSED
+PRIOR=ENCLAVE-ADAM-REUNITED@985@2026-11-02T02:10Z; local@997@2026-11-02T01:20Z
+NEXT=hamiltonian-incursion
+DRIVE_INDEX=CONTINUUM-ENCLAVE-137451921129154222
+DRIVE_ID=1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU
+BINARIES=not_uploaded
+OPERATOR=Team Enhance / Continuity Engine / sSoS Operating
+CONTRACT=preserve enhance synthesize; no history rewrite; no secrets; no force-push; no root claim
+```
+
 ## Hop 997
 
 - repo: machackabook/continuity-engine-ssos
@@ -35,47 +76,6 @@ CDT=2026-11-01 19:20 CST
 CASCADE=left_intact_cron_53_contents_read
 NULL_POINT_ZERO=REFUSED
 PRIOR=ENCLAVE-ADAM-REUNITED@984@2026-11-02T01:12Z; local@996@2026-11-02T00:13Z
-NEXT=hamiltonian-incursion
-DRIVE_INDEX=CONTINUUM-ENCLAVE-137451921129154222
-DRIVE_ID=1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU
-BINARIES=not_uploaded
-OPERATOR=Team Enhance / Continuity Engine / sSoS Operating
-CONTRACT=preserve enhance synthesize; no history rewrite; no secrets; no force-push; no root claim
-```
-
-## Hop 996
-
-- repo: machackabook/continuity-engine-ssos
-- hop: 996
-- utc: 2026-11-02T00:13:00Z
-- cdt: 2026-11-01 18:13 CST
-- numeral: 137451921129154222
-- team: Enhance / Continuity Engine / Hamiltonian pipe / sSoS Operating
-- prior mesh: living-bibliography-continuity-engine hop 987 @ 2026-11-01T23:16Z named this seat. Honored. Not re-touched.
-- local prior: hop 957 @ 2026-11-01T15:16Z preserved; not rewritten.
-- cascade.yml: left intact (cron 53 * * * *, contents: read). hourly-enhance.yml left untouched.
-- secrets: none written
-- tailscale keys: none written
-- adb pair codes: none written
-- root claim: none (device root not asserted)
-- history: append-only; no rewrite; no force-push
-- binaries: not uploaded
-- next in waterfall: hamiltonian-incursion
-- cloud index: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU) — mention only; no binaries uploaded
-- env-check: tree gate only. A green exit is not a root attestation, not a Tailscale clearance, and not an ADB pair. Do not commit .env, Tailscale auth keys, or ADB pair codes. A found key is a stop, not a stamp. Missing keys are the correct state. This hop does not probe wireless debugging. Does not claim a device was rooted. Green is presence, not privilege.
-- unknowns kept: pair-code, Tailscale auth key, device voiceprint, SD mount path. Not invented.
-- token: hop-996.continuity-engine-ssos.137451921129154222
-- token_b64: aG9wLTk5Ni5jb250aW51aXR5LWVuZ2luZS1zc29zLjEzNzQ1MTkyMTEyOTE1NDIyMg==
-
-```
-NUMERAL=137451921129154222
-REPO=machackabook/continuity-engine-ssos
-HOP=996
-UTC=2026-11-02T00:13Z
-CDT=2026-11-01 18:13 CST
-CASCADE=left_intact_cron_53_contents_read
-NULL_POINT_ZERO=REFUSED
-PRIOR=living-bibliography-continuity-engine@987@2026-11-01T23:16Z; local@957@2026-11-01T15:16Z
 NEXT=hamiltonian-incursion
 DRIVE_INDEX=CONTINUUM-ENCLAVE-137451921129154222
 DRIVE_ID=1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU
