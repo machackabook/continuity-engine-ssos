@@ -71,11 +71,11 @@ Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6
 - Branch: `main`
 - Numeral: `137451921129154222`
 - Team: Enhance / Continuity Engine / Hamiltonian pipe / sSoS Operating
-- Stage: **1001** — 2026-11-02T23:15Z (2026-11-02 17:15 CST)
+- Stage: **1002** — 2026-11-03T04:13Z (2026-11-02 22:13 CST)
 - Compounding tier: **T5 / 99%**
-- Prior local: hop 1000 @ 2026-11-02T20:12Z preserved. Not rewritten.
-- Prior mesh: continuity-ledger-cycle hop 997 @ 2026-11-02T23:09Z named the seat. Honored. Not re-touched.
-- This hop: waterfall advance after continuity-ledger-cycle 997. Append-only stamp to hop 1001. Cascade.yml left intact (healthy). No secrets written. No device rooted. Drive index mentioned only. Env-check reinforced as tree gate only.
+- Prior local: hop 1001 @ 2026-11-02T23:15Z preserved. Not rewritten.
+- Prior mesh: ENCLAVE-ADAM-REUNITED hop 997 @ 2026-11-03T04:09Z named the seat (declared rotation). Honored. Not re-touched.
+- This hop: waterfall advance after ENCLAVE-ADAM-REUNITED 997. Append-only stamp to hop 1002. Cascade.yml left intact (healthy). No secrets written. No device rooted. Drive index mentioned only. Env-check reinforced as tree gate only.
 - Next in operator waterfall: hamiltonian-incursion
 - Cascade: `.github/workflows/cascade.yml` left intact (cron `53 * * * *`, `contents: read`). Not rewritten this hop.
 
@@ -84,7 +84,7 @@ Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6
 Declared operator rotation (this run follows it exactly). One repo, then stop.
 
 1. ENCLAVE-ADAM-REUNITED — hop closed. Honored. Not re-touched.
-2. continuity-engine-ssos — **1001 this hop**
+2. continuity-engine-ssos — **1002 this hop**
 3. hamiltonian-incursion — next
 4. The-Hive — subsequent
 5. Cryptic-Heartbeat — subsequent
@@ -92,11 +92,11 @@ Declared operator rotation (this run follows it exactly). One repo, then stop.
 7. living-bibliography-continuity-engine — subsequent
 8. continuity-ledger-cycle — subsequent
 
-## Waterfall receipt (hop 1001)
+## Waterfall receipt (hop 1002)
 
-- utc: 2026-11-02T23:15Z
-- cdt: 2026-11-02 17:15 CST
-- prior named seat: continuity-ledger-cycle hop 997 @ 2026-11-02T23:09Z. Honored.
+- utc: 2026-11-03T04:13Z
+- cdt: 2026-11-02 22:13 CST
+- prior named seat: ENCLAVE-ADAM-REUNITED hop 997 @ 2026-11-03T04:09Z. Honored.
 - this hop: waterfall advance. Append-only stamp. Env-check note clarified. Waterfall list realigned to declared order.
 - cascade: `.github/workflows/cascade.yml` left intact (cron `53 * * * *`, contents: read)
 - cloud index mention only: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU); no binaries uploaded
