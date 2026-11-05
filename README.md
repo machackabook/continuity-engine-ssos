@@ -71,10 +71,10 @@ Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6
 - Branch: `main`
 - Numeral: `137451921129154222`
 - Team: Enhance / Continuity Engine / sSoS Operating
-- Stage: **1013** — 2026-11-04T16:15Z (2026-11-04 10:15 CST)
+- Stage: **1014** — 2026-11-05T04:14Z (2026-11-04 22:14 CST)
 - Compounding tier: **T5 / 99%**
-- Prior local: hop 1012 @ 2026-11-03T15:18Z preserved. Not rewritten.
-- This hop: waterfall advance after prior 1012. Append-only stamp to hop 1013. Cascade.yml left intact (healthy). No secrets written. No device rooted. Drive index mentioned only. Env-check reinforced as tree gate only.
+- Prior local: hop 1013 @ 2026-11-04T16:15Z preserved. Not rewritten.
+- This hop: waterfall advance after prior 1013. Append-only stamp to hop 1014. Cascade.yml left intact (healthy). No secrets written. No device rooted. Drive index mentioned only. Env-check reinforced as tree gate only.
 - Next in operator waterfall: hamiltonian-incursion
 - Cascade: `.github/workflows/cascade.yml` left intact (cron `53 * * * *`, `contents: read`). Not rewritten this hop.
 
@@ -83,7 +83,7 @@ Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6
 Declared operator rotation (this run follows it exactly). One repo, then stop.
 
 1. ENCLAVE-ADAM-REUNITED — hop closed. Honored. Not re-touched.
-2. continuity-engine-ssos — **1013 this hop**
+2. continuity-engine-ssos — **1014 this hop**
 3. hamiltonian-incursion — next
 4. The-Hive — subsequent
 5. Cryptic-Heartbeat — subsequent
@@ -91,11 +91,11 @@ Declared operator rotation (this run follows it exactly). One repo, then stop.
 7. living-bibliography-continuity-engine — subsequent
 8. continuity-ledger-cycle — subsequent
 
-## Waterfall receipt (hop 1013)
+## Waterfall receipt (hop 1014)
 
-- utc: 2026-11-04T16:15Z
-- cdt: 2026-11-04 10:15 CST
-- prior local: hop 1012 @ 2026-11-03T15:18Z. Honored.
+- utc: 2026-11-05T04:14Z
+- cdt: 2026-11-04 22:14 CST
+- prior local: hop 1013 @ 2026-11-04T16:15Z. Honored.
 - this hop: waterfall advance. Append-only stamp. Env-check note clarified. Waterfall list realigned to declared operator order.
 - cascade: `.github/workflows/cascade.yml` left intact (cron `53 * * * *`, contents: read)
 - cloud index mention only: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU); no binaries uploaded
