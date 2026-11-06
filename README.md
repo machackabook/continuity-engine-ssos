@@ -71,10 +71,10 @@ Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6
 - Branch: `main`
 - Numeral: `137451921129154222`
 - Team: Enhance / Continuity Engine / sSoS Operating
-- Stage: **1018** — 2026-11-06T00:18Z (2026-11-05 18:18 CST)
+- Stage: **1019** — 2026-11-06T15:19Z (2026-11-06 09:19 CST)
 - Compounding tier: **T5 / 99%**
-- Prior local: hop 1017 @ 2026-11-05T22:15Z preserved. Not rewritten.
-- This hop: waterfall advance after prior 1017 (following ENCLAVE-ADAM-REUNITED hop 1086). Append-only stamp to hop 1018. Cascade.yml left intact (healthy). No secrets written. No device rooted. Drive index mentioned only. Env-check reinforced as tree gate only.
+- Prior local: hop 1018 @ 2026-11-06T00:18Z preserved. Not rewritten.
+- This hop: waterfall advance after ENCLAVE-ADAM-REUNITED hop 1093 @ 2026-11-06T15:12Z. Append-only stamp to hop 1019. Cascade.yml left intact (healthy). No secrets written. No device rooted. Drive index mentioned only. Env-check reinforced as tree gate only.
 - Next in operator waterfall: hamiltonian-incursion
 - Cascade: `.github/workflows/cascade.yml` left intact (cron `53 * * * *`, `contents: read`). Not rewritten this hop.
 
@@ -83,7 +83,7 @@ Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6
 Declared operator rotation (this run follows it exactly). One repo, then stop.
 
 1. ENCLAVE-ADAM-REUNITED — hop closed. Honored. Not re-touched.
-2. continuity-engine-ssos — **1018 this hop**
+2. continuity-engine-ssos — **1019 this hop**
 3. hamiltonian-incursion — next
 4. The-Hive — subsequent
 5. Cryptic-Heartbeat — subsequent
@@ -91,12 +91,12 @@ Declared operator rotation (this run follows it exactly). One repo, then stop.
 7. living-bibliography-continuity-engine — subsequent
 8. continuity-ledger-cycle — subsequent
 
-## Waterfall receipt (hop 1018)
+## Waterfall receipt (hop 1019)
 
-- utc: 2026-11-06T00:18Z
-- cdt: 2026-11-05 18:18 CST
-- prior local: hop 1017 @ 2026-11-05T22:15Z. Honored.
-- this hop: waterfall advance after ENCLAVE-ADAM-REUNITED 1086. Append-only stamp. Env-check note clarified. Waterfall list realigned to declared operator order.
+- utc: 2026-11-06T15:19Z
+- cdt: 2026-11-06 09:19 CST
+- prior local: hop 1018 @ 2026-11-06T00:18Z. Honored.
+- this hop: waterfall advance after ENCLAVE-ADAM-REUNITED 1093. Append-only stamp. Env-check note clarified. Waterfall list realigned to declared operator order.
 - cascade: `.github/workflows/cascade.yml` left intact (cron `53 * * * *`, contents: read)
 - cloud index mention only: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU); no binaries uploaded
 - next: hamiltonian-incursion
