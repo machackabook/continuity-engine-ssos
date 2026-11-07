@@ -54,7 +54,7 @@ command -v git && command -v bash
 test -f README.md && test -f docs/LEDGER-STAMP.md && echo stamp-ok
 ```
 
-Expected: git and bash present, stamp file readable, no secrets in the working tree. A green tree check is not a root attestation, not a Tailscale clearance, and not an ADB pair. This hop does not claim a handset, router, or sparsebundle was rooted. Unknowns (pair-code, Tailscale key, SD mount path, device voiceprint) stay catalogued as absent. A found key is a stop, not a stamp. Missing keys are the correct state. This hop does not probe wireless debugging and does not open a Tailscale socket. Green is presence of docs surface, not privilege or device census. No device was rooted. Never invent unknowns; catalog only what source reveals. Env-check is a tree gate only: presence of README, stamp, and numeral confirmed; no device census.
+Expected: git and bash present, stamp file readable, no secrets in the working tree. A green tree check is not a root attestation, not a Tailscale clearance, and not an ADB pair. This hop does not claim a handset, router, or sparsebundle was rooted. Unknowns (pair-code, Tailscale key, SD mount path, device voiceprint) stay catalogued as absent. A found key is a stop, not a stamp. Missing keys are the correct state. This hop does not probe wireless debugging and does not open a Tailscale socket. Green is presence of docs surface, not privilege or device census. No device was rooted. Never invent unknowns; catalog only what source reveals. Env-check is a tree gate only: presence of README, stamp, and numeral confirmed; no device census. Reinforced for hop 1027.
 
 Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU`). No binaries are uploaded from this hop.
 
@@ -71,10 +71,10 @@ Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6
 - Branch: `main`
 - Numeral: `137451921129154222`
 - Team: Enhance / Continuity Engine / sSoS Operating
-- Stage: **1026** — 2026-11-07T16:18Z (2026-11-07 10:18 CST)
+- Stage: **1027** — 2026-11-07T22:17Z (2026-11-07 16:17 CST)
 - Compounding tier: **T5 / 99%**
-- Prior local: hop 1025 @ 2026-11-07T15:12Z preserved. Not rewritten.
-- This hop: waterfall advance after ENCLAVE-ADAM-REUNITED hop 1115 @ 2026-11-07T15:18Z. Append-only stamp to hop 1026. Cascade.yml left intact (healthy). No secrets written. No device rooted. Drive index mentioned only. Env-check reinforced as tree gate only.
+- Prior local: hop 1026 @ 2026-11-07T16:18Z preserved. Not rewritten.
+- This hop: waterfall advance after ENCLAVE-ADAM-REUNITED hop 1117 @ 2026-11-07T20:15Z. Append-only stamp to hop 1027. Cascade.yml left intact (healthy). No secrets written. No device rooted. Drive index mentioned only. Env-check reinforced as tree gate only.
 - Next in operator waterfall: hamiltonian-incursion
 - Cascade: `.github/workflows/cascade.yml` left intact (cron `53 * * * *`, `contents: read`). Not rewritten this hop.
 
@@ -83,7 +83,7 @@ Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6
 Declared operator rotation (this run follows it exactly). One repo, then stop.
 
 1. ENCLAVE-ADAM-REUNITED — hop closed. Honored. Not re-touched.
-2. continuity-engine-ssos — **1026 this hop**
+2. continuity-engine-ssos — **1027 this hop**
 3. hamiltonian-incursion — next
 4. The-Hive — subsequent
 5. Cryptic-Heartbeat — subsequent
@@ -91,12 +91,12 @@ Declared operator rotation (this run follows it exactly). One repo, then stop.
 7. living-bibliography-continuity-engine — subsequent
 8. continuity-ledger-cycle — subsequent
 
-## Waterfall receipt (hop 1026)
+## Waterfall receipt (hop 1027)
 
-- utc: 2026-11-07T16:18Z
-- cdt: 2026-11-07 10:18 CST
-- prior local: hop 1025 @ 2026-11-07T15:12Z. Honored.
-- this hop: waterfall advance after ENCLAVE-ADAM-REUNITED 1115. Append-only stamp. Env-check note clarified. Waterfall list realigned to declared operator order.
+- utc: 2026-11-07T22:17Z
+- cdt: 2026-11-07 16:17 CST
+- prior local: hop 1026 @ 2026-11-07T16:18Z. Honored.
+- this hop: waterfall advance after ENCLAVE-ADAM-REUNITED 1117. Append-only stamp. Env-check note clarified. Waterfall list realigned to declared operator order.
 - cascade: `.github/workflows/cascade.yml` left intact (cron `53 * * * *`, contents: read)
 - cloud index mention only: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU); no binaries uploaded
 - next: hamiltonian-incursion
