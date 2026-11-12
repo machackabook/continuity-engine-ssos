@@ -54,7 +54,7 @@ command -v git && command -v bash
 test -f README.md && test -f docs/LEDGER-STAMP.md && echo stamp-ok
 ```
 
-Expected: git and bash present, stamp file readable, no secrets in the working tree. A green tree check is not a root attestation, not a Tailscale clearance, and not an ADB pair. This hop does not claim a handset, router, or sparsebundle was rooted. Unknowns (pair-code, Tailscale key, SD mount path, device voiceprint) stay catalogued as absent. A found key is a stop, not a stamp. Missing keys are the correct state. This hop does not probe wireless debugging and does not open a Tailscale socket. Green is presence of docs surface, not privilege or device census. No device was rooted. Never invent unknowns; catalog only what source reveals. Env-check is a tree gate only: presence of README, stamp, and numeral confirmed; no device census. Reinforced for hop 1204: pure presence check of the docs surface; unknowns remain cataloged but uninvented. Source tree is the sole trusted neighbor.
+Expected: git and bash present, stamp file readable, no secrets in the working tree. A green tree check is not a root attestation, not a Tailscale clearance, and not an ADB pair. This hop does not claim a handset, router, or sparsebundle was rooted. Unknowns (pair-code, Tailscale key, SD mount path, device voiceprint) stay catalogued as absent. A found key is a stop, not a stamp. Missing keys are the correct state. This hop does not probe wireless debugging and does not open a Tailscale socket. Green is presence of docs surface, not privilege or device census. No device was rooted. Never invent unknowns; catalog only what source reveals. Env-check is a tree gate only: presence of README, stamp, and numeral confirmed; no device census. Reinforced for hop 1210: pure presence check of the docs surface; unknowns remain cataloged but uninvented. Source tree is the sole trusted neighbor.
 
 Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU`). No binaries are uploaded from this hop.
 
@@ -71,12 +71,12 @@ Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6
 - Branch: `main`
 - Numeral: `137451921129154222`
 - Team: Enhance / Continuity Engine / sSoS Operating
-- Stage: **1204** — 2026-11-12T01:16Z (2026-11-11 19:16 CST)
+- Stage: **1210** — 2026-11-12T08:14Z (2026-11-12 02:14 CST)
 - Compounding tier: **T5 / 99%**
 - Prior local: hop 1203 @ 2026-11-12T00:12Z preserved. Not rewritten.
-- Mesh prior: gaia-visualizer hop 1204 @ 2026-11-12T01:15Z. Honored. Not re-touched.
-- This hop: waterfall advance after gaia-visualizer 1204 major/minor hold. Append-only stamp to hop 1204. Cascade.yml left intact (healthy cron + lint). No secrets written. No device rooted. Drive index mentioned only. Env-check note reinforced as pure tree-gate presence check of README/stamp/numeral only.
-- Next in operator waterfall: living-bibliography-continuity-engine
+- Mesh prior: continuity-ledger-cycle hop 1209 @ 2026-11-12T07:14Z. Honored. Not re-touched.
+- This hop: waterfall advance after continuity-ledger-cycle 1209. Append-only stamp to hop 1210. Cascade.yml left intact (healthy cron + lint). No secrets written. No device rooted. Drive index mentioned only. Env-check note reinforced as pure tree-gate presence check of README/stamp/numeral only.
+- Next in operator waterfall: hamiltonian-incursion
 - Cascade: `.github/workflows/cascade.yml` left intact (cron `53 * * * *`, `contents: read`). Not rewritten this hop.
 
 ## Waterfall (one repo per enhance hop)
@@ -84,26 +84,26 @@ Cloud index only: Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6
 Declared operator rotation (this run follows it exactly). One repo, then stop.
 
 1. ENCLAVE-ADAM-REUNITED — hop closed. Honored. Not re-touched.
-2. continuity-engine-ssos — **1204 this hop**
-3. hamiltonian-incursion — hop 1205 closed @ 2026-11-12T01:16Z. Honored. Not re-touched.
+2. continuity-engine-ssos — **1210 this hop**
+3. hamiltonian-incursion — next
 4. The-Hive — hop closed. Honored. Not re-touched.
 5. Cryptic-Heartbeat — hop closed. Honored. Not re-touched.
-6. gaia-visualizer — hop 1204 closed @ 2026-11-12T01:15Z. Honored. Not re-touched.
-7. living-bibliography-continuity-engine — next
-8. continuity-ledger-cycle — hop closed. Honored. Not re-touched.
+6. gaia-visualizer — subsequent
+7. living-bibliography-continuity-engine — subsequent
+8. continuity-ledger-cycle — hop 1209 closed. Honored. Not re-touched.
 
-Next cycle continues at living-bibliography-continuity-engine.
+Next cycle continues at hamiltonian-incursion.
 
-## Waterfall receipt (hop 1204)
+## Waterfall receipt (hop 1210)
 
-- utc: 2026-11-12T01:16Z
-- cdt: 2026-11-11 19:16 CST
+- utc: 2026-11-12T08:14Z
+- cdt: 2026-11-12 02:14 CST
 - prior local: hop 1203 @ 2026-11-12T00:12Z. Honored.
-- mesh prior: gaia-visualizer hop 1204 @ 2026-11-12T01:15Z. Honored. Not re-touched.
-- this hop: README status realignment + env-check clarity reinforced + mesh prior note + kernel align to major/minor hold
+- mesh prior: continuity-ledger-cycle hop 1209 @ 2026-11-12T07:14Z. Honored. Not re-touched.
+- this hop: README status realignment + env-check clarity reinforced + mesh prior note
 - cascade: `.github/workflows/cascade.yml` left intact (cron `53 * * * *`, contents: read)
 - cloud index mention only: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU); no binaries uploaded
-- next: living-bibliography-continuity-engine
+- next: hamiltonian-incursion
 
 ## Role
 
