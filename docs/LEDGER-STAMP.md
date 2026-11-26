@@ -2,6 +2,39 @@
 
 Append-only. Do not rewrite prior rows. No secrets. No history rewrite.
 
+## Hop 1388
+
+- Numeral: `137451921129154222`
+- Actor: Team Enhance / Continuity Engine / sSoS Operating
+- When: 2026-11-26T15:23:00Z
+- CDT: 2026-11-26 09:23 CST
+- Hop: 1388 (surface stage 1388)
+- Repo touched: `continuity-engine-ssos` only. Waterfall stops here.
+- Fiscal snapshot: Stripe Cryptic News LLC livemode balance $0.00 USD; Coinbase Default portfolio USD available 0. No non-zero signal. Opportunity: none. Skeptical mesh holds.
+- Drive continuum folder: `CONTINUUM-ENCLAVE-137451921129154222` (mentioned only; FULL STOP loops).
+- Prior stamp on this file: 2026-11-23T19:26:00Z (hop 1301). Honored. Not rewritten.
+- Mesh prior: hamiltonian-incursion hop 1375 @ 2026-11-25T02:10Z. Honored. Not re-touched.
+- Rule: one repo per run. Next in operator rotation: hamiltonian-incursion.
+- Cascade: `.github/workflows/cascade.yml` left intact. Hourly cron `53 * * * *` present, `contents: read` set, lint-docs still requires README, SECURITY.md, stamp, numeral, and absence of `.env` / `secrets.yml` / `id_rsa`. No secret material added.
+- Secrets: none written. History: append-only. No force-push.
+- Token: hop-1388.continuity-engine-ssos.137451921129154222
+- token_b64: aG9wLTEzODguY29udGludWl0eS1lbmdpbmUtc3Nvcy4xMzc0NTE5MjExMjkxNTQyMjI=
+
+```
+NUMERAL=137451921129154222
+REPO=machackabook/continuity-engine-ssos
+HOP=1388
+UTC=2026-11-26T15:23Z
+CDT=2026-11-26 09:23 CST
+FISCAL=Stripe_0.00_Coinbase_USD_0
+CASCADE=left_intact_cron_53_contents_read
+NULL_POINT_ZERO=REFUSED
+PRIOR=local@1301@2026-11-23T19:26Z; hamiltonian-incursion@1375@2026-11-25T02:10Z
+NEXT=hamiltonian-incursion
+OPERATOR=Continuity Engine / sSoS Operating
+CONTRACT=preserve enhance synthesize; no history rewrite; no secrets; no force-push; no root claim; Drive loops FULL STOP
+```
+
 ## Hop 1301
 
 - Numeral: `137451921129154222`
